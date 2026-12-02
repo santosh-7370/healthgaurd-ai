@@ -1,0 +1,2001 @@
+Age,Gender,BMI,Smoking Status,Alcohol Consumption,Physical Activity,Sleep Duration,Chronic Disease History,Stress Level,Health Risk Level
+23,Male,30.99,Current,0,9.4,5.2,None,5,Low
+65,Male,21.57,Never,2,5.9,5.8,Hypertension,10,Moderate
+58,Male,15.0,Former,1,5.8,7.1,Hypertension,6,Low
+45,Male,16.31,Former,8,3.0,6.8,Hypertension,10,High
+44,Female,32.89,Former,6,7.1,11.0,Hypertension,6,High
+71,Male,23.41,Never,18,8.8,5.1,None,9,Moderate
+23,Female,21.6,Never,19,6.5,6.8,None,2,Low
+61,Male,34.04,Never,3,2.3,5.0,None,4,Moderate
+30,Female,32.08,Never,20,5.4,6.5,None,3,Low
+23,Male,25.63,Never,12,7.6,6.5,None,8,Low
+50,Female,23.97,Current,6,9.4,8.2,Diabetes,6,Moderate
+78,Female,24.81,Former,8,1.6,6.4,None,3,Moderate
+63,Male,26.68,Former,9,1.3,6.7,Hypertension,2,Moderate
+65,Female,33.82,Never,3,4.1,6.4,None,4,Low
+62,Male,27.7,Never,19,1.3,5.0,None,2,Moderate
+66,Male,29.28,Former,0,9.8,6.1,Diabetes,7,Moderate
+49,Female,31.58,Never,1,4.2,6.5,None,9,Low
+25,Female,19.42,Never,6,5.3,7.1,None,10,Low
+70,Male,29.43,Never,3,2.3,7.8,None,3,Low
+45,Male,23.97,Former,1,4.5,6.7,Diabetes,5,Moderate
+49,Female,15.0,Current,8,9.8,6.6,None,6,Moderate
+40,Female,15.0,Never,8,4.9,4.6,Heart Disease,5,High
+29,Other,20.21,Never,2,0.1,7.8,Heart Disease,5,Low
+75,Female,28.26,Never,17,2.4,6.0,Diabetes,3,High
+66,Female,26.09,Never,19,9.8,8.0,None,2,Low
+57,Male,26.46,Former,15,9.9,8.8,Hypertension,5,Moderate
+42,Female,35.64,Never,11,2.1,6.7,None,1,Low
+69,Male,18.9,Former,20,6.2,5.6,Heart Disease,1,High
+51,Female,25.36,Never,7,0.8,7.0,None,6,Low
+45,Male,27.08,Never,9,5.8,7.5,None,9,Low
+45,Female,21.67,Current,0,1.3,6.6,None,6,Moderate
+32,Female,25.65,Never,15,8.2,6.2,Diabetes,1,Low
+23,Female,17.18,Current,2,9.4,7.8,Heart Disease,9,Moderate
+52,Female,32.83,Never,14,1.7,7.7,None,7,Moderate
+73,Male,21.96,Current,17,4.6,6.5,None,4,Moderate
+21,Female,36.06,Never,4,1.0,4.7,Diabetes,3,High
+71,Male,25.33,Never,13,3.4,7.6,Diabetes,9,High
+69,Male,30.85,Current,6,0.7,5.9,Diabetes,5,High
+35,Male,25.22,Never,8,2.6,7.3,None,2,Low
+57,Male,25.34,Never,11,9.9,7.2,Hypertension,3,Low
+28,Male,22.46,Current,5,0.4,4.4,Diabetes,3,High
+65,Female,26.12,Former,17,8.6,7.1,None,5,Low
+61,Female,27.15,Former,8,0.8,7.7,None,4,Low
+39,Female,21.42,Former,10,5.3,7.9,None,6,Low
+22,Male,24.85,Current,17,4.5,7.2,None,4,Low
+78,Male,22.33,Current,5,9.3,4.2,Diabetes,7,High
+45,Male,37.46,Former,9,2.0,8.8,None,5,High
+73,Female,25.03,Never,21,1.8,7.6,Hypertension,10,High
+60,Female,33.54,Never,8,7.5,5.3,None,9,Moderate
+66,Male,24.48,Former,2,7.3,5.9,Heart Disease,4,High
+65,Female,26.85,Current,6,7.0,7.3,Diabetes,1,High
+30,Male,18.63,Never,21,0.3,8.0,Hypertension,6,Moderate
+40,Male,23.18,Never,16,2.6,6.3,Diabetes,4,Moderate
+46,Male,26.59,Never,17,8.4,8.2,None,10,Moderate
+48,Male,33.75,Former,5,6.0,4.5,Diabetes,5,High
+20,Female,26.65,Current,18,6.0,5.5,Diabetes,3,High
+51,Female,32.7,Never,8,3.0,4.1,None,4,Moderate
+27,Male,28.83,Former,17,2.6,5.7,Heart Disease,9,High
+64,Female,33.96,Current,19,9.5,9.1,None,2,High
+60,Female,25.19,Current,4,7.3,9.9,Hypertension,10,High
+75,Female,37.93,Never,20,1.3,7.3,None,3,High
+64,Female,22.98,Current,13,9.4,6.1,Diabetes,9,High
+40,Male,21.51,Former,16,5.8,6.7,None,6,Low
+77,Female,19.21,Current,16,3.3,7.7,None,6,High
+43,Male,37.62,Never,3,4.0,4.8,None,3,Moderate
+38,Other,29.76,Former,16,7.3,6.2,Heart Disease,8,High
+74,Male,23.76,Former,4,3.8,9.0,None,7,Moderate
+40,Female,31.99,Never,5,5.8,5.5,Hypertension,5,Moderate
+22,Male,29.08,Never,2,7.1,6.0,None,5,Low
+47,Male,35.72,Former,3,2.0,7.0,Diabetes,6,High
+67,Female,17.45,Former,21,9.4,7.4,None,5,Low
+29,Female,24.12,Never,7,3.6,6.1,Hypertension,10,Moderate
+46,Male,23.09,Never,8,4.2,7.1,Heart Disease,1,Low
+26,Female,15.24,Never,10,7.0,7.9,None,3,Low
+60,Female,31.01,Current,15,6.1,9.7,None,9,High
+47,Male,24.09,Current,12,4.4,6.8,Heart Disease,8,High
+38,Female,29.35,Never,11,6.5,6.9,None,4,Low
+32,Female,37.77,Never,18,9.0,9.1,None,6,Moderate
+52,Female,23.66,Never,10,8.0,6.2,None,1,Low
+59,Male,23.31,Never,16,8.2,5.1,Diabetes,2,Moderate
+76,Male,26.12,Current,20,2.6,7.4,Heart Disease,10,High
+45,Female,30.63,Former,14,4.2,8.5,Hypertension,7,High
+27,Female,22.55,Never,0,5.5,7.5,Hypertension,1,Low
+69,Female,22.22,Never,5,0.4,6.9,None,8,Low
+57,Other,31.0,Never,13,7.7,5.0,None,5,Moderate
+61,Female,27.47,Current,10,3.2,6.9,None,6,High
+24,Female,15.0,Former,6,2.8,8.7,None,9,Low
+37,Female,19.13,Former,7,2.6,5.3,None,9,Low
+65,Female,33.31,Never,1,2.8,6.7,Hypertension,2,Moderate
+69,Male,27.59,Current,5,3.4,6.5,None,4,Moderate
+44,Male,21.54,Never,17,6.0,6.0,None,3,Low
+67,Female,24.61,Current,0,5.8,7.3,None,10,Moderate
+70,Male,25.57,Current,18,2.6,7.6,None,8,High
+42,Male,29.33,Never,7,2.1,7.6,None,7,Moderate
+73,Female,18.44,Current,17,8.3,5.6,None,1,Moderate
+35,Male,21.13,Never,5,0.9,4.7,None,9,Moderate
+32,Male,26.92,Former,18,5.1,7.4,Hypertension,6,High
+60,Female,24.98,Never,12,5.2,6.3,Diabetes,3,Moderate
+57,Female,28.47,Never,18,5.7,9.6,Diabetes,5,High
+26,Male,19.11,Never,1,8.9,9.6,Diabetes,5,Low
+69,Male,27.36,Never,17,6.2,9.8,Hypertension,3,Moderate
+30,Male,31.18,Never,5,9.7,5.7,Heart Disease,10,Moderate
+67,Female,28.03,Never,7,8.7,7.8,None,10,Low
+18,Female,26.22,Former,0,2.1,8.2,Hypertension,1,Low
+67,Male,25.0,Never,20,2.4,8.1,None,10,High
+66,Female,21.16,Never,14,3.4,6.5,None,5,Low
+66,Male,25.13,Current,21,3.9,8.8,None,8,High
+59,Male,32.05,Current,12,5.5,7.0,None,8,High
+47,Other,24.88,Never,3,2.3,7.2,Diabetes,6,Moderate
+61,Male,20.87,Never,7,2.2,4.8,None,8,Moderate
+35,Male,22.94,Former,9,3.8,7.9,Hypertension,7,Moderate
+66,Male,26.54,Former,3,6.7,6.6,Diabetes,9,High
+52,Female,23.56,Never,20,6.9,7.7,None,5,Low
+46,Female,28.02,Former,21,9.8,7.3,None,8,Moderate
+49,Other,28.22,Never,12,2.0,7.3,None,10,Moderate
+53,Male,30.12,Never,12,3.9,6.9,None,10,Moderate
+20,Male,32.9,Former,15,9.6,8.1,Heart Disease,2,Moderate
+26,Female,30.68,Former,14,6.9,6.7,Hypertension,5,Moderate
+33,Male,20.64,Current,1,5.9,5.0,Diabetes,6,High
+25,Female,20.8,Never,11,5.4,7.8,None,7,Low
+45,Female,25.11,Never,17,0.8,5.9,Diabetes,7,High
+59,Male,23.15,Never,17,8.9,5.1,Diabetes,9,High
+58,Female,19.58,Never,13,6.3,5.6,None,6,Low
+47,Male,23.2,Never,19,5.7,7.4,None,8,Low
+71,Male,23.03,Former,12,5.4,6.9,None,9,Moderate
+53,Female,22.01,Former,8,3.9,4.0,None,2,Low
+22,Female,23.86,Former,9,2.5,6.5,Heart Disease,7,High
+65,Female,31.63,Never,15,7.6,8.6,Hypertension,4,High
+53,Female,26.54,Never,19,5.1,6.4,None,10,High
+57,Other,38.35,Former,5,0.3,6.8,Heart Disease,6,High
+53,Other,26.39,Never,6,4.0,8.5,None,7,Low
+52,Female,23.99,Current,14,9.3,8.1,None,8,Moderate
+23,Male,25.52,Never,16,3.7,8.4,Heart Disease,3,Moderate
+52,Female,26.83,Former,8,4.1,3.1,Heart Disease,6,High
+67,Other,27.76,Current,14,6.2,9.4,Hypertension,8,High
+36,Male,36.3,Former,0,8.0,7.9,None,8,Low
+55,Male,21.1,Former,6,6.7,10.4,Heart Disease,3,Moderate
+19,Male,29.97,Former,21,8.5,5.9,Diabetes,9,High
+39,Male,26.58,Never,12,1.1,4.5,Hypertension,2,Moderate
+45,Female,17.33,Former,19,9.2,7.0,None,3,Low
+78,Male,29.51,Current,4,9.0,6.6,None,9,Moderate
+31,Female,32.09,Current,6,5.2,7.9,Diabetes,7,High
+35,Female,21.04,Never,21,6.2,8.5,Diabetes,6,Moderate
+43,Female,25.45,Never,21,2.1,6.9,Hypertension,6,High
+79,Male,16.53,Current,19,4.5,6.7,Hypertension,10,High
+70,Male,18.95,Former,6,2.0,7.7,Hypertension,3,Moderate
+20,Female,30.95,Never,17,0.2,6.6,Hypertension,3,High
+32,Female,23.07,Never,10,9.8,6.5,None,5,Low
+68,Female,19.73,Never,18,2.6,8.5,None,9,Moderate
+21,Female,26.69,Never,18,5.9,8.8,None,6,Low
+71,Male,22.78,Never,9,3.0,8.5,Diabetes,8,High
+35,Female,23.05,Never,6,3.7,6.8,None,9,Low
+74,Male,29.34,Never,21,4.0,4.0,None,9,High
+36,Male,19.46,Current,9,3.4,6.8,Heart Disease,5,High
+44,Female,20.79,Never,9,6.4,5.9,Diabetes,5,Moderate
+59,Male,26.3,Never,14,9.6,6.8,None,1,Low
+25,Male,30.54,Never,20,4.3,6.1,None,1,Low
+52,Male,31.94,Never,2,9.7,7.0,Diabetes,5,Moderate
+49,Male,22.04,Current,21,6.7,5.5,None,8,High
+66,Female,30.37,Current,9,6.1,5.2,None,9,High
+79,Male,21.42,Never,0,2.4,8.7,None,5,Low
+59,Female,35.0,Never,6,0.6,5.6,None,6,High
+43,Female,19.6,Never,10,8.5,7.0,Diabetes,9,Low
+43,Male,32.41,Never,14,5.7,8.3,None,4,Moderate
+43,Male,22.09,Never,12,4.1,8.3,None,2,Low
+68,Female,35.97,Never,2,8.1,8.1,None,10,Moderate
+37,Female,28.57,Never,10,3.1,7.4,None,6,Low
+28,Female,20.22,Former,5,7.8,8.0,None,2,Low
+38,Female,22.78,Never,5,3.3,8.9,Diabetes,3,Low
+19,Male,29.56,Never,15,9.2,7.6,None,4,Low
+24,Male,30.97,Never,17,2.7,4.4,None,3,Moderate
+23,Female,25.13,Never,3,1.4,6.3,None,5,Low
+65,Male,25.73,Never,13,7.0,8.0,Diabetes,9,High
+62,Female,29.44,Never,9,1.6,6.1,None,8,Moderate
+61,Female,26.19,Never,7,9.5,9.3,Heart Disease,10,High
+46,Female,18.77,Never,15,6.6,6.9,Hypertension,9,Moderate
+62,Male,21.27,Current,5,2.3,7.1,Hypertension,4,High
+27,Male,26.72,Current,16,2.1,8.6,Hypertension,1,High
+73,Male,31.82,Never,8,9.2,6.7,None,2,Low
+49,Male,33.9,Never,2,6.1,7.2,Heart Disease,8,Moderate
+76,Female,29.55,Former,17,8.9,8.3,Heart Disease,4,High
+27,Male,26.99,Former,18,1.1,4.9,None,8,High
+48,Male,29.39,Never,12,9.3,6.6,Hypertension,5,Moderate
+61,Male,22.03,Never,15,5.2,8.2,None,9,Moderate
+48,Male,24.7,Never,3,6.7,7.1,Hypertension,6,Low
+45,Female,21.21,Former,7,3.7,9.1,Diabetes,10,High
+28,Male,19.01,Never,7,0.6,4.8,Heart Disease,3,Moderate
+41,Other,27.23,Never,16,9.6,4.6,None,8,Low
+32,Male,26.46,Never,7,9.9,8.1,Hypertension,6,Low
+36,Female,29.08,Never,16,3.6,8.2,Diabetes,2,Moderate
+60,Male,28.34,Never,6,9.4,6.7,None,3,Low
+57,Male,26.76,Former,13,1.7,7.6,Hypertension,4,High
+55,Female,28.39,Former,4,1.5,8.0,Hypertension,2,Moderate
+40,Other,25.28,Never,12,0.7,5.9,Diabetes,10,High
+77,Female,27.65,Never,1,3.9,6.0,Heart Disease,3,High
+23,Male,21.72,Current,16,0.5,7.3,None,6,Moderate
+39,Male,27.42,Never,0,3.9,8.3,None,6,Low
+25,Female,28.98,Never,21,1.4,5.4,None,6,Moderate
+39,Male,22.02,Never,18,7.3,6.7,None,7,Low
+77,Female,25.77,Current,12,8.3,6.7,None,10,High
+40,Female,22.26,Current,20,6.9,7.6,Heart Disease,10,High
+74,Female,22.76,Current,17,2.0,7.0,None,9,High
+48,Female,19.65,Former,3,7.7,6.2,Hypertension,5,Low
+61,Female,32.08,Never,16,2.5,8.7,None,8,High
+46,Male,31.04,Never,8,7.6,6.2,None,2,Low
+34,Male,28.29,Never,18,5.7,6.6,Diabetes,9,High
+65,Female,35.76,Former,19,3.7,4.8,Hypertension,2,High
+78,Female,24.52,Former,20,0.8,6.0,None,2,Moderate
+34,Male,41.27,Never,9,8.3,7.7,Heart Disease,9,High
+66,Male,24.32,Current,4,9.4,7.4,None,8,Low
+34,Female,26.83,Never,2,6.7,7.8,None,2,Low
+62,Female,23.43,Never,3,9.6,7.8,None,10,Low
+66,Female,27.44,Never,21,9.3,9.9,Hypertension,2,Moderate
+45,Male,29.85,Current,12,1.9,6.0,None,1,Moderate
+63,Male,24.91,Current,7,7.3,4.7,Diabetes,10,High
+34,Female,34.74,Never,9,3.5,5.5,Hypertension,3,Moderate
+22,Male,26.74,Current,3,4.9,6.0,None,3,Low
+23,Female,26.91,Current,12,1.6,5.6,Diabetes,8,High
+45,Female,20.77,Current,9,9.7,7.1,None,7,Low
+73,Male,27.68,Current,17,7.3,8.8,None,6,High
+25,Male,24.8,Never,0,2.7,9.2,None,10,Low
+46,Male,22.34,Current,20,3.7,7.7,None,1,Moderate
+61,Female,21.46,Former,1,4.2,10.0,None,10,Moderate
+30,Female,39.39,Former,9,7.5,6.5,None,3,Moderate
+62,Male,24.13,Never,7,9.3,4.7,Hypertension,7,Moderate
+36,Female,17.92,Former,15,3.2,8.5,None,4,Low
+68,Male,21.87,Current,14,4.7,4.4,None,3,Moderate
+53,Male,25.23,Never,4,5.9,5.9,Hypertension,4,Low
+51,Female,28.34,Current,10,3.9,7.7,None,6,Moderate
+28,Male,28.38,Never,11,5.0,6.9,Hypertension,9,Moderate
+46,Male,29.02,Never,10,1.1,6.7,Hypertension,2,Moderate
+71,Female,22.15,Never,0,1.7,5.3,None,7,Low
+19,Male,27.27,Current,3,4.0,7.0,None,9,Low
+65,Female,20.94,Former,11,9.1,8.4,None,8,Low
+48,Male,22.28,Never,5,3.5,7.0,None,10,Low
+62,Male,20.73,Former,11,2.5,5.8,None,1,Low
+59,Male,19.32,Never,3,7.4,5.3,Diabetes,4,Low
+44,Male,31.03,Never,16,9.5,5.9,Hypertension,5,Moderate
+37,Male,29.08,Current,4,4.6,7.5,None,6,Moderate
+56,Male,30.58,Former,14,0.1,7.5,Heart Disease,4,High
+26,Female,25.7,Current,18,6.9,5.9,None,3,Low
+54,Male,29.54,Former,7,4.2,3.9,Heart Disease,9,High
+23,Male,16.34,Current,3,6.7,7.6,Diabetes,3,Moderate
+58,Male,29.99,Never,0,2.8,5.7,None,10,Moderate
+56,Male,26.42,Never,7,0.0,8.0,None,1,Low
+23,Male,28.76,Never,2,3.4,5.9,None,5,Low
+64,Female,27.48,Former,19,7.0,5.6,Heart Disease,7,High
+43,Male,20.37,Former,21,3.9,7.2,None,10,Moderate
+66,Female,17.71,Former,21,2.2,10.3,Heart Disease,8,High
+20,Female,21.8,Never,20,4.6,8.0,None,1,Low
+29,Male,28.44,Never,12,7.5,7.2,None,8,Low
+48,Male,29.09,Former,7,1.2,7.5,Hypertension,4,Moderate
+29,Male,18.39,Current,9,6.9,4.5,None,9,Moderate
+38,Female,20.4,Never,5,6.7,5.4,None,8,Low
+58,Male,21.74,Never,18,3.7,3.5,Heart Disease,2,High
+26,Female,23.64,Never,9,9.7,9.4,None,4,Low
+60,Female,18.42,Never,8,8.9,9.1,Heart Disease,9,Moderate
+24,Female,18.11,Never,15,3.2,7.5,Heart Disease,10,High
+28,Female,21.23,Never,8,0.3,7.2,None,7,Low
+54,Other,25.95,Former,7,3.1,4.8,Hypertension,3,Moderate
+67,Male,19.36,Never,5,2.0,6.7,None,4,Low
+28,Male,24.9,Never,1,5.5,9.5,Hypertension,8,Low
+36,Male,31.0,Never,0,9.2,7.2,Heart Disease,6,Moderate
+75,Female,18.73,Current,8,8.7,6.2,Heart Disease,3,High
+79,Female,24.43,Never,21,3.1,4.5,Heart Disease,3,High
+54,Female,30.83,Never,5,4.3,8.9,None,2,Low
+45,Male,23.33,Never,14,0.4,6.9,Hypertension,5,Moderate
+39,Other,22.52,Former,7,5.4,4.5,None,5,Low
+55,Female,31.55,Current,6,0.6,5.7,Heart Disease,6,High
+54,Female,23.91,Never,3,9.4,5.2,None,10,Low
+36,Other,31.24,Never,12,8.7,6.8,None,7,Low
+19,Male,27.73,Never,14,2.1,7.3,None,6,Low
+27,Male,23.72,Former,7,7.0,6.3,None,4,Low
+77,Female,27.99,Current,11,5.7,8.1,None,7,High
+43,Male,27.17,Never,10,8.0,7.1,None,10,Low
+47,Male,30.81,Never,5,4.8,8.5,Diabetes,1,Moderate
+46,Male,22.65,Current,15,1.9,6.5,Diabetes,4,High
+66,Male,25.71,Former,12,6.4,11.0,None,1,Moderate
+22,Female,25.18,Never,1,0.8,6.2,Diabetes,3,Low
+23,Female,29.16,Never,10,5.8,5.7,None,1,Low
+35,Male,20.17,Never,8,2.1,5.6,Diabetes,6,Moderate
+48,Male,30.79,Current,17,6.8,6.7,None,9,High
+59,Male,27.92,Former,6,8.3,4.6,Hypertension,10,High
+48,Female,18.65,Former,21,1.1,7.4,None,3,Moderate
+45,Female,31.78,Current,13,4.0,4.3,None,7,High
+76,Female,37.12,Never,2,7.3,7.2,Hypertension,4,Moderate
+27,Male,30.71,Never,8,1.6,5.1,Diabetes,4,High
+53,Male,32.92,Never,19,5.7,6.5,Diabetes,7,High
+51,Male,25.94,Current,5,6.7,7.8,None,7,Low
+47,Female,16.86,Former,15,3.5,10.2,None,6,Moderate
+68,Male,15.91,Never,17,8.3,5.5,Diabetes,1,Moderate
+34,Female,26.83,Never,15,5.1,6.8,None,5,Low
+77,Female,22.42,Former,1,6.3,6.0,None,3,Low
+38,Male,20.74,Former,8,1.4,5.8,None,1,Low
+51,Male,25.17,Former,7,0.2,6.0,None,1,Low
+50,Male,28.7,Never,7,0.5,8.2,None,5,Moderate
+70,Male,17.95,Current,19,9.0,6.3,None,2,Moderate
+45,Male,23.17,Current,0,8.8,10.1,Hypertension,8,Moderate
+35,Female,33.35,Former,11,8.1,7.6,Hypertension,1,Moderate
+19,Male,19.91,Former,21,2.0,5.6,Diabetes,3,High
+40,Male,30.02,Current,19,5.3,6.5,Hypertension,10,High
+69,Female,22.98,Current,13,8.0,5.9,None,8,High
+18,Female,28.34,Former,21,6.7,8.1,Heart Disease,6,High
+73,Male,31.21,Never,8,1.2,4.7,Diabetes,1,High
+51,Female,29.35,Never,13,9.0,5.1,Hypertension,1,Moderate
+26,Female,30.23,Current,11,1.6,6.2,None,10,High
+36,Female,19.51,Former,1,1.7,8.0,Hypertension,8,Moderate
+52,Female,31.29,Never,0,9.0,8.7,Hypertension,10,Moderate
+37,Male,21.07,Never,19,4.8,8.9,Hypertension,9,Moderate
+24,Female,26.85,Current,3,3.7,7.7,Diabetes,1,Moderate
+59,Male,26.84,Current,7,5.5,6.9,Heart Disease,9,High
+59,Female,28.02,Current,13,9.8,8.1,Heart Disease,5,High
+25,Female,27.25,Never,12,1.2,5.4,Hypertension,7,Moderate
+35,Male,21.11,Current,11,7.6,4.4,Heart Disease,5,High
+33,Male,18.48,Current,21,3.3,7.6,Heart Disease,8,High
+58,Female,30.04,Never,17,1.2,5.6,None,9,High
+63,Female,26.47,Never,20,4.2,6.9,Hypertension,10,High
+63,Male,31.48,Current,14,5.5,7.2,None,6,High
+76,Female,25.27,Never,21,2.1,7.3,None,3,Moderate
+65,Female,18.19,Former,13,4.1,8.3,None,7,Moderate
+37,Female,30.52,Former,11,6.4,8.2,None,5,Low
+24,Male,23.57,Former,17,5.8,7.3,None,3,Low
+56,Male,27.28,Never,19,7.2,6.4,None,8,Moderate
+74,Female,22.13,Former,1,8.4,7.2,None,1,Low
+78,Male,34.05,Never,20,4.1,6.2,Hypertension,5,High
+32,Female,20.94,Current,15,4.2,6.7,Heart Disease,7,High
+32,Male,23.75,Never,19,5.0,10.7,Heart Disease,10,High
+20,Female,26.06,Former,15,5.7,7.3,None,7,Low
+26,Male,19.82,Current,20,1.1,7.6,None,10,High
+52,Male,27.22,Never,6,3.1,6.0,Diabetes,9,High
+51,Female,33.88,Never,4,1.7,8.4,None,3,Moderate
+40,Female,22.95,Current,4,3.9,8.1,Heart Disease,9,High
+37,Female,27.55,Never,5,9.7,8.1,Diabetes,4,Low
+69,Other,15.0,Never,4,5.8,7.3,None,7,Low
+46,Other,25.3,Never,9,4.3,8.4,None,3,Low
+68,Female,23.87,Current,4,5.7,8.8,None,6,Moderate
+77,Male,21.24,Former,3,6.7,7.4,Hypertension,7,Moderate
+37,Female,31.12,Never,11,4.3,6.8,None,10,Moderate
+30,Female,23.8,Current,17,4.5,8.3,Diabetes,10,High
+77,Male,24.58,Never,2,7.0,5.7,Hypertension,9,Moderate
+57,Male,23.54,Never,11,0.6,6.0,None,6,Low
+36,Female,15.53,Never,14,5.4,6.9,None,9,Low
+56,Female,19.61,Never,15,5.5,4.6,None,2,Low
+49,Female,30.5,Never,2,7.6,8.2,None,10,Low
+74,Other,15.0,Former,16,9.8,5.7,Hypertension,3,Moderate
+33,Female,21.52,Never,0,8.0,6.3,Hypertension,5,Low
+79,Male,23.42,Former,5,5.0,6.7,Diabetes,10,High
+76,Male,34.57,Never,7,1.7,7.1,None,8,High
+29,Male,29.5,Never,18,5.9,6.5,None,9,Moderate
+28,Male,22.6,Never,4,8.3,6.9,Diabetes,7,Low
+51,Female,32.28,Former,17,9.3,6.9,Hypertension,7,High
+20,Female,21.65,Former,21,8.3,6.4,Diabetes,2,Moderate
+36,Male,30.75,Never,21,1.9,5.9,Hypertension,10,High
+44,Male,18.43,Never,6,7.1,8.5,Heart Disease,7,Moderate
+78,Female,31.08,Never,2,8.8,4.1,None,7,Moderate
+79,Male,23.39,Current,4,6.8,6.7,None,5,Moderate
+27,Female,20.15,Never,16,6.9,6.3,Diabetes,10,Moderate
+73,Male,24.37,Current,4,5.0,7.6,None,5,Moderate
+23,Female,26.94,Never,14,6.4,5.0,Diabetes,2,Moderate
+64,Male,22.93,Never,8,2.9,6.3,None,2,Low
+70,Female,28.38,Former,16,0.9,6.9,None,7,High
+73,Male,22.47,Never,13,8.3,8.5,None,8,Low
+31,Female,28.73,Never,12,9.4,7.5,Diabetes,3,Low
+73,Male,27.8,Current,17,8.6,5.3,Diabetes,7,High
+25,Male,25.18,Never,21,3.3,6.3,None,10,Moderate
+50,Female,23.2,Never,8,0.9,8.2,None,6,Low
+47,Male,26.29,Never,11,2.8,5.3,None,10,Moderate
+37,Male,28.36,Never,13,8.4,6.9,None,2,Low
+19,Male,36.22,Current,18,6.6,7.0,Diabetes,5,High
+65,Male,30.38,Never,10,9.7,6.5,None,6,Low
+38,Male,30.58,Current,8,3.4,10.8,None,4,High
+59,Female,41.56,Former,18,5.5,6.4,None,2,Moderate
+43,Male,28.18,Current,20,7.9,7.6,Hypertension,5,High
+41,Female,28.02,Current,12,2.3,5.9,Hypertension,4,High
+72,Other,29.16,Current,2,9.6,7.7,Hypertension,3,Moderate
+23,Male,20.25,Former,6,5.9,8.2,Hypertension,4,Low
+63,Female,23.19,Never,10,0.1,6.2,Heart Disease,5,High
+64,Female,22.87,Never,15,0.3,6.9,None,9,Moderate
+41,Female,28.87,Former,14,8.8,5.7,Diabetes,5,High
+34,Male,24.59,Never,18,6.5,5.4,Hypertension,5,Moderate
+18,Male,26.22,Former,0,7.6,8.5,None,4,Low
+76,Male,31.15,Never,10,7.8,6.2,Diabetes,6,High
+76,Female,29.99,Current,15,4.2,3.6,Hypertension,3,High
+32,Other,24.66,Never,21,8.0,9.5,Hypertension,9,Moderate
+19,Female,22.02,Current,3,9.4,5.9,None,5,Low
+25,Male,31.4,Never,19,1.7,6.7,None,5,Moderate
+22,Female,29.52,Never,0,7.6,9.3,Heart Disease,1,Low
+69,Male,17.15,Current,4,3.1,6.8,None,9,Moderate
+73,Female,23.87,Current,18,3.2,6.8,None,5,High
+27,Male,26.36,Former,17,4.1,5.3,None,2,Low
+64,Female,29.55,Current,21,8.6,4.7,None,2,High
+29,Female,30.23,Never,13,0.2,6.8,Diabetes,4,High
+40,Male,26.98,Current,13,4.3,7.5,Hypertension,8,High
+55,Male,28.54,Never,11,6.8,7.4,Heart Disease,1,Moderate
+62,Female,25.83,Former,11,1.1,6.3,None,2,Low
+72,Male,22.0,Never,11,7.9,7.0,None,6,Low
+20,Female,24.14,Never,6,9.4,4.4,None,5,Low
+30,Female,25.6,Former,18,0.9,7.6,None,10,High
+35,Female,25.32,Former,7,1.5,7.2,Diabetes,8,High
+37,Male,15.7,Never,13,9.7,9.8,None,7,Low
+79,Male,23.43,Current,14,2.0,7.0,None,4,High
+66,Male,25.79,Former,11,0.8,5.7,Heart Disease,7,High
+37,Other,24.04,Never,13,9.5,6.9,Hypertension,6,Low
+78,Male,24.22,Former,1,8.9,6.5,None,3,Low
+48,Male,28.04,Never,6,6.6,7.6,Diabetes,4,Moderate
+49,Male,19.89,Never,9,5.5,7.0,None,10,Low
+44,Other,17.03,Former,8,9.2,5.2,Diabetes,6,Moderate
+26,Male,23.69,Never,19,6.6,4.7,Hypertension,5,Moderate
+75,Female,29.47,Never,19,6.6,7.4,None,8,Moderate
+18,Female,34.28,Former,15,8.4,8.9,None,3,Low
+28,Female,29.57,Never,7,6.5,7.1,None,3,Low
+32,Other,17.87,Current,1,5.0,8.1,Diabetes,10,High
+35,Female,24.29,Current,16,3.9,8.4,None,9,High
+26,Female,26.83,Never,19,5.0,7.4,Diabetes,5,Moderate
+19,Male,26.42,Former,10,5.2,5.9,None,10,Moderate
+60,Female,28.3,Never,18,3.6,7.3,None,4,Low
+78,Female,20.73,Former,20,4.5,8.7,None,7,High
+25,Female,25.84,Never,12,8.0,7.7,None,1,Low
+36,Female,27.69,Current,4,4.2,8.0,None,7,Moderate
+49,Other,29.79,Never,0,0.3,6.4,Hypertension,2,Moderate
+75,Female,21.31,Former,16,2.8,6.7,Heart Disease,3,High
+61,Female,23.71,Never,12,2.3,6.8,None,9,Moderate
+65,Male,15.0,Never,3,7.9,6.9,Hypertension,3,Low
+54,Male,22.27,Never,1,4.5,8.6,None,5,Low
+43,Male,22.77,Former,21,2.8,3.7,Diabetes,10,High
+30,Male,20.2,Current,7,8.1,7.0,None,10,Low
+71,Male,26.36,Never,7,0.2,6.9,Hypertension,5,Moderate
+67,Male,25.21,Never,13,1.7,5.1,None,1,Low
+19,Female,15.0,Never,8,8.3,7.9,None,3,Low
+62,Male,26.62,Never,20,5.5,6.0,Hypertension,7,High
+23,Female,20.67,Current,14,7.7,6.5,None,4,Low
+63,Female,28.03,Current,7,8.4,9.6,None,8,Moderate
+69,Male,18.83,Current,5,9.4,8.4,None,10,Moderate
+26,Male,25.66,Never,18,0.6,7.8,Heart Disease,7,High
+44,Male,24.03,Never,13,8.0,7.5,None,7,Low
+25,Other,27.08,Former,20,7.1,6.8,Hypertension,6,Moderate
+53,Male,26.15,Never,7,2.1,9.8,Diabetes,2,Moderate
+75,Female,24.17,Former,0,9.3,8.1,Hypertension,6,Low
+23,Female,17.51,Never,19,4.0,6.0,None,10,Moderate
+42,Other,17.82,Never,5,8.9,5.0,Hypertension,7,Low
+78,Male,22.46,Current,18,6.1,7.8,None,8,High
+36,Male,25.46,Never,15,5.3,6.9,Hypertension,9,Moderate
+26,Male,22.34,Current,5,1.6,5.0,None,4,Moderate
+48,Male,28.75,Never,16,9.1,7.6,Diabetes,4,Moderate
+49,Male,24.05,Never,1,5.6,6.6,Diabetes,10,Moderate
+59,Female,20.48,Never,8,0.1,7.7,None,5,Low
+37,Female,24.05,Never,7,0.2,7.6,None,8,Low
+77,Female,26.67,Former,14,7.8,6.1,None,7,Moderate
+50,Female,27.19,Never,11,1.6,7.9,Hypertension,2,Moderate
+35,Male,35.27,Former,13,6.0,6.3,None,4,Moderate
+77,Female,22.02,Current,10,6.8,6.4,Hypertension,4,High
+75,Female,25.12,Never,16,2.8,6.3,None,2,Low
+48,Female,27.72,Never,3,5.7,8.6,Heart Disease,8,Moderate
+19,Female,25.38,Never,15,2.4,6.6,None,10,Low
+55,Male,22.9,Current,1,9.5,8.9,None,10,Moderate
+52,Male,17.44,Former,1,8.6,9.5,None,2,Low
+27,Male,22.84,Never,15,2.9,6.0,Hypertension,5,Moderate
+57,Male,19.92,Former,3,5.3,3.0,None,3,Low
+70,Female,16.52,Never,16,5.0,8.5,None,1,Low
+24,Male,21.36,Never,2,9.6,6.5,None,7,Low
+62,Female,20.06,Never,3,3.9,5.8,Diabetes,9,Moderate
+26,Female,28.54,Current,20,5.6,6.2,Heart Disease,1,High
+64,Male,28.63,Never,3,9.3,6.4,None,7,Low
+43,Male,20.8,Never,20,1.6,8.8,None,1,Low
+18,Female,24.15,Never,7,5.5,7.2,None,9,Low
+77,Female,15.84,Former,17,1.1,8.8,None,1,Moderate
+28,Male,22.93,Never,20,6.2,7.7,Heart Disease,5,Moderate
+54,Male,27.57,Never,2,3.7,6.6,None,2,Low
+29,Female,29.79,Never,7,9.7,6.5,Hypertension,5,Low
+75,Male,21.79,Former,12,4.2,7.8,Heart Disease,5,High
+63,Female,30.97,Never,19,1.4,8.1,Hypertension,6,High
+67,Male,17.62,Current,4,8.3,8.4,None,9,Moderate
+44,Male,19.01,Never,4,8.2,6.6,Hypertension,10,Low
+46,Female,29.19,Never,8,6.9,7.2,None,4,Low
+57,Female,34.19,Current,4,7.5,7.8,None,10,High
+66,Female,28.07,Current,5,2.6,6.5,Heart Disease,5,High
+70,Male,25.29,Never,2,6.4,5.4,None,2,Low
+19,Other,15.0,Current,18,0.4,5.9,None,7,High
+59,Female,15.0,Former,17,2.0,6.7,None,8,High
+24,Male,26.17,Never,3,9.3,7.9,None,4,Low
+35,Male,23.64,Current,11,7.4,8.8,Hypertension,6,High
+69,Male,19.75,Current,14,2.3,5.1,Diabetes,5,High
+33,Female,25.84,Never,13,1.1,6.2,Hypertension,2,Moderate
+67,Male,26.1,Former,21,9.5,6.5,None,4,Moderate
+46,Female,30.41,Never,14,1.1,8.1,None,5,Moderate
+32,Male,26.21,Never,15,2.6,6.3,None,4,Low
+38,Other,31.89,Current,0,1.8,6.4,None,10,High
+50,Male,25.54,Former,1,0.1,5.0,Diabetes,4,High
+65,Female,24.9,Former,13,3.1,7.7,Hypertension,7,High
+55,Male,31.03,Former,19,9.7,6.8,Heart Disease,1,High
+75,Male,20.41,Former,8,3.4,6.1,Diabetes,4,High
+71,Female,40.14,Never,14,5.0,6.6,None,9,High
+64,Female,27.45,Current,4,7.5,8.6,Hypertension,9,High
+55,Female,27.48,Former,10,5.5,5.6,Diabetes,10,High
+35,Male,28.23,Former,16,7.4,5.8,Heart Disease,1,Moderate
+43,Female,35.26,Never,14,6.6,8.8,None,9,Moderate
+25,Female,29.62,Never,2,6.1,7.1,Hypertension,3,Low
+41,Female,17.15,Never,19,6.5,7.9,None,1,Low
+75,Male,32.8,Never,20,8.0,7.6,Diabetes,1,High
+44,Female,23.73,Never,10,7.1,7.0,Heart Disease,8,Moderate
+25,Female,26.06,Former,7,7.9,6.5,Heart Disease,6,Moderate
+58,Other,18.85,Current,11,1.5,8.2,None,6,High
+77,Male,28.24,Never,17,6.8,8.6,None,9,Moderate
+71,Male,22.11,Never,9,7.4,8.5,Diabetes,1,Low
+34,Female,26.02,Former,0,3.0,5.3,Hypertension,1,Low
+46,Female,24.02,Never,1,8.7,8.8,Heart Disease,10,Moderate
+50,Female,35.51,Current,17,3.0,6.5,None,7,High
+33,Male,35.81,Never,17,2.4,5.9,Diabetes,8,High
+34,Male,25.74,Never,16,8.7,6.8,Hypertension,6,Moderate
+32,Female,25.83,Never,2,2.5,8.2,None,2,Low
+79,Male,23.56,Current,3,4.2,7.8,None,6,Moderate
+64,Male,31.25,Never,8,3.7,6.6,Diabetes,10,High
+70,Female,23.79,Former,5,9.0,8.2,None,2,Low
+68,Female,23.31,Never,8,4.6,7.2,Diabetes,2,Moderate
+77,Female,30.59,Never,12,6.9,6.2,Hypertension,4,High
+24,Male,22.7,Current,6,7.9,6.0,None,5,Low
+72,Male,25.3,Never,2,6.3,7.6,None,7,Low
+22,Female,17.28,Never,8,9.4,6.9,Heart Disease,2,Low
+47,Male,29.16,Former,15,8.0,5.1,Diabetes,10,High
+54,Male,35.59,Current,13,4.0,8.2,Diabetes,2,High
+40,Male,29.25,Never,7,9.5,6.3,Diabetes,3,Low
+27,Female,33.1,Never,6,5.2,9.2,Hypertension,10,Moderate
+29,Female,21.1,Current,12,0.2,5.0,Heart Disease,4,High
+69,Female,26.73,Former,3,2.6,6.7,Hypertension,6,Moderate
+37,Female,20.6,Current,18,6.2,6.0,Hypertension,5,High
+37,Male,24.32,Current,19,1.6,5.6,None,3,High
+75,Male,29.52,Former,0,5.8,6.3,None,6,Moderate
+26,Male,26.03,Never,21,3.6,9.5,Diabetes,8,High
+74,Male,18.15,Never,0,5.3,7.2,None,1,Low
+75,Male,18.66,Former,10,0.0,5.9,Diabetes,9,High
+55,Male,18.32,Former,14,8.5,4.4,Heart Disease,2,Moderate
+28,Male,28.06,Current,7,3.6,4.6,None,10,High
+27,Female,36.23,Former,4,1.4,6.2,None,10,High
+35,Female,32.58,Never,1,4.4,6.1,Hypertension,10,High
+53,Male,15.64,Never,16,4.9,6.7,None,7,Low
+27,Female,32.89,Former,0,6.4,3.8,Diabetes,10,High
+46,Female,30.37,Never,10,5.2,6.9,Hypertension,9,High
+25,Female,17.46,Current,8,0.4,8.4,None,7,Moderate
+51,Female,23.92,Former,21,8.7,9.3,Hypertension,9,High
+19,Male,31.2,Never,20,4.6,4.3,None,4,Moderate
+61,Female,28.36,Former,17,0.8,5.9,None,9,High
+21,Male,18.69,Former,16,7.7,5.8,None,10,Low
+30,Male,28.68,Current,11,6.6,7.2,None,7,Moderate
+28,Male,15.0,Never,7,6.5,5.3,Heart Disease,2,Moderate
+69,Male,24.34,Former,3,4.3,9.4,None,3,Low
+21,Male,31.42,Never,21,4.1,7.1,None,2,Low
+44,Male,25.6,Former,8,5.4,6.8,None,6,Low
+54,Female,22.91,Never,9,0.5,9.2,None,5,Moderate
+49,Male,30.12,Current,3,3.0,7.0,None,9,Moderate
+60,Male,30.57,Current,6,9.9,7.6,Diabetes,3,Moderate
+67,Male,32.31,Former,13,6.6,5.9,None,2,Moderate
+42,Male,30.05,Former,9,4.2,5.1,Hypertension,7,High
+69,Male,31.12,Never,12,2.2,6.1,None,2,Moderate
+37,Male,29.31,Former,4,7.5,10.1,None,10,Moderate
+79,Male,26.88,Never,1,2.6,7.9,None,1,Low
+49,Female,25.97,Former,19,1.6,7.4,Diabetes,5,High
+63,Female,24.27,Never,9,1.5,5.6,Heart Disease,10,High
+72,Female,19.2,Former,7,7.3,8.3,None,6,Low
+67,Female,20.53,Never,6,6.4,5.1,Heart Disease,9,High
+70,Female,24.03,Former,14,0.7,4.8,None,5,Moderate
+51,Other,26.76,Former,12,1.2,6.2,Hypertension,8,High
+20,Female,32.99,Never,8,6.3,9.7,Diabetes,8,High
+48,Female,25.28,Never,20,5.7,9.7,None,6,Moderate
+29,Female,30.72,Current,19,6.9,6.4,None,2,Moderate
+73,Female,31.11,Former,4,1.8,6.1,None,10,High
+32,Male,24.3,Never,14,7.3,4.7,Hypertension,1,Low
+32,Male,28.59,Never,21,9.4,7.1,None,4,Low
+33,Male,24.23,Never,10,6.0,7.2,Heart Disease,7,Moderate
+57,Male,32.38,Former,0,2.0,8.1,None,8,Moderate
+53,Female,28.81,Former,2,6.8,8.3,Heart Disease,6,Moderate
+76,Male,19.31,Never,14,3.4,6.7,None,5,Low
+43,Female,26.34,Former,19,0.5,7.8,Hypertension,5,High
+35,Female,34.07,Former,2,3.0,6.0,None,10,Moderate
+21,Female,24.56,Current,12,9.1,7.8,None,4,Low
+18,Male,27.83,Never,10,4.1,6.3,None,9,Low
+41,Male,28.34,Never,6,8.6,7.6,Hypertension,1,Low
+75,Female,20.11,Never,13,5.1,7.5,None,7,Low
+50,Female,28.16,Never,19,5.2,7.1,Hypertension,7,High
+73,Other,18.25,Never,5,0.1,8.1,Heart Disease,7,High
+24,Female,22.25,Never,1,6.4,4.8,None,5,Low
+23,Female,31.09,Never,7,1.1,5.5,None,7,Low
+69,Male,27.36,Former,6,4.8,6.6,None,5,Low
+24,Male,23.92,Never,15,2.6,5.0,None,6,Low
+21,Male,27.82,Former,11,3.9,6.4,None,9,Moderate
+43,Female,25.19,Never,0,5.4,6.5,Diabetes,7,Moderate
+75,Female,25.57,Former,7,0.1,8.8,None,8,High
+60,Male,28.92,Never,16,2.8,7.2,None,10,High
+24,Female,21.72,Current,10,9.9,8.4,Hypertension,3,Low
+69,Male,25.71,Current,12,0.6,7.4,None,6,High
+70,Male,23.88,Never,5,3.2,6.3,Hypertension,7,Moderate
+67,Male,17.25,Former,7,3.2,7.2,Heart Disease,7,High
+73,Male,20.71,Never,2,3.8,8.0,None,2,Low
+32,Female,33.65,Former,1,6.8,8.7,None,8,Low
+78,Male,27.5,Never,0,2.5,6.8,Diabetes,2,Moderate
+37,Female,18.62,Never,13,4.6,4.7,Hypertension,5,Moderate
+67,Female,17.49,Never,3,6.4,4.6,Diabetes,8,High
+53,Male,24.92,Current,12,3.2,6.5,Diabetes,3,High
+66,Male,33.62,Never,20,9.5,3.7,Hypertension,2,High
+56,Female,24.53,Former,15,9.8,9.5,Hypertension,7,Moderate
+57,Male,32.3,Never,12,1.2,7.8,Diabetes,3,Moderate
+56,Female,27.33,Never,2,3.4,6.1,Hypertension,9,Moderate
+66,Male,27.95,Never,10,2.1,5.4,Hypertension,9,High
+63,Female,18.55,Current,19,1.9,8.4,None,4,High
+26,Female,30.38,Current,8,4.9,5.4,Diabetes,8,High
+69,Male,23.76,Never,18,5.6,5.6,None,3,Low
+51,Male,29.99,Former,15,4.3,5.9,None,10,High
+38,Other,21.27,Never,5,2.7,7.2,None,3,Low
+49,Male,26.42,Never,3,2.8,7.9,None,9,Low
+77,Male,27.33,Former,0,9.9,8.7,Hypertension,8,Moderate
+71,Male,24.7,Never,6,9.2,8.5,None,4,Low
+69,Male,27.6,Never,7,0.8,7.0,Hypertension,9,High
+46,Female,24.11,Former,14,6.6,8.4,None,7,Low
+66,Female,22.12,Never,12,4.6,6.1,None,7,Low
+41,Male,33.85,Current,10,6.9,4.5,None,4,High
+60,Female,30.95,Former,15,6.0,6.1,Hypertension,3,High
+57,Male,21.54,Current,16,8.9,5.9,Diabetes,7,High
+33,Male,28.46,Former,15,0.7,6.1,None,1,Low
+34,Female,21.64,Current,19,3.5,5.7,None,4,High
+21,Other,19.34,Never,7,9.9,6.4,None,2,Low
+26,Male,30.88,Former,18,1.8,7.9,None,1,Low
+44,Male,16.64,Former,9,1.3,9.4,None,1,Low
+47,Female,30.32,Current,4,7.3,4.6,Heart Disease,1,High
+28,Female,24.19,Never,3,7.8,5.2,None,10,Low
+43,Male,24.4,Former,2,6.7,5.9,None,8,Low
+55,Male,27.63,Current,21,7.8,8.1,Heart Disease,10,High
+32,Female,28.52,Never,3,6.9,6.7,Hypertension,1,Low
+38,Male,21.2,Current,18,1.4,6.0,None,10,High
+40,Male,29.23,Never,17,6.1,8.0,Hypertension,6,Moderate
+49,Male,26.09,Never,9,7.8,8.3,Heart Disease,8,Moderate
+40,Male,18.97,Former,20,8.7,7.0,None,9,Low
+63,Male,24.62,Never,19,2.5,5.9,None,3,Moderate
+38,Female,32.68,Never,20,1.3,7.4,Diabetes,8,High
+44,Female,34.22,Never,10,7.8,6.7,Diabetes,7,High
+41,Female,29.23,Never,6,2.6,6.7,Heart Disease,5,High
+29,Other,19.31,Current,0,0.3,6.3,None,5,Low
+60,Male,28.05,Current,18,8.3,8.3,Heart Disease,3,High
+32,Male,29.92,Former,19,5.1,7.3,None,2,Low
+36,Female,29.27,Never,11,3.3,8.4,Diabetes,10,High
+67,Male,29.58,Former,1,0.1,8.9,Heart Disease,8,High
+76,Female,27.39,Current,18,0.4,7.6,None,6,High
+59,Female,25.12,Former,6,7.9,6.3,None,7,Low
+74,Male,22.34,Never,12,4.9,8.5,Hypertension,5,Moderate
+70,Male,15.63,Never,14,1.5,7.7,Diabetes,3,High
+47,Male,27.27,Current,3,3.6,10.6,None,10,High
+65,Male,26.47,Current,1,1.7,7.4,Diabetes,10,High
+38,Male,28.4,Never,1,1.1,8.0,None,3,Low
+46,Male,18.54,Current,21,2.8,7.4,None,9,High
+51,Female,28.85,Never,21,5.5,6.9,None,5,Moderate
+77,Female,36.18,Never,9,2.1,6.6,Heart Disease,8,High
+70,Female,25.91,Current,9,3.4,7.4,None,2,Moderate
+48,Male,25.18,Former,8,4.8,7.7,Hypertension,5,Moderate
+58,Male,27.11,Never,7,4.2,8.6,None,2,Low
+30,Male,36.07,Current,11,1.3,7.4,Heart Disease,9,High
+67,Male,20.18,Current,7,0.4,6.4,Diabetes,4,High
+52,Female,26.56,Never,13,0.4,6.5,None,3,Moderate
+51,Male,21.34,Former,8,3.5,5.1,None,7,Moderate
+65,Male,22.66,Current,13,7.2,9.3,None,10,High
+57,Female,25.24,Former,20,1.3,6.2,None,4,Moderate
+22,Male,32.51,Current,4,7.9,8.4,Diabetes,8,High
+35,Male,34.87,Former,1,7.2,7.4,Hypertension,7,Moderate
+28,Male,27.83,Never,11,0.0,7.4,None,5,Low
+63,Female,23.54,Never,2,0.3,6.8,Diabetes,9,High
+20,Female,38.46,Current,5,2.0,5.9,None,2,Moderate
+30,Male,23.28,Current,17,0.6,5.6,None,9,High
+55,Female,22.53,Never,9,5.3,9.4,None,5,Low
+61,Female,16.27,Never,12,0.4,7.2,None,1,Low
+49,Female,32.76,Current,17,8.0,8.6,Hypertension,10,High
+71,Male,30.53,Never,2,4.9,8.9,None,8,Low
+74,Male,38.07,Never,10,7.3,6.4,Hypertension,9,High
+26,Female,18.27,Current,0,7.5,7.6,None,2,Low
+77,Male,33.08,Current,10,5.1,7.1,Hypertension,8,High
+56,Female,25.86,Current,4,9.3,5.4,None,7,Moderate
+57,Female,29.69,Former,20,9.9,6.7,None,10,High
+23,Male,16.93,Never,5,3.6,7.8,None,4,Low
+56,Female,33.13,Current,4,1.3,6.3,None,10,High
+62,Female,29.59,Never,0,3.6,6.5,None,8,Low
+54,Female,25.3,Never,2,2.2,6.8,None,3,Low
+23,Male,28.85,Current,4,5.3,10.0,Diabetes,3,High
+50,Female,21.52,Former,5,3.8,4.4,None,10,Moderate
+76,Female,22.49,Current,16,4.8,7.7,Diabetes,7,High
+62,Female,23.09,Never,19,7.6,6.6,Hypertension,2,Moderate
+26,Female,15.87,Current,18,2.7,6.1,None,2,Moderate
+77,Female,29.98,Former,21,5.4,6.6,Hypertension,9,High
+77,Male,31.7,Former,19,3.4,7.9,None,2,Moderate
+28,Male,21.85,Current,10,7.8,8.0,Diabetes,3,Moderate
+67,Male,27.31,Never,8,6.4,7.3,Diabetes,7,Moderate
+43,Female,24.12,Former,14,0.1,8.5,Diabetes,9,High
+54,Female,27.21,Former,7,6.6,8.8,None,4,Low
+45,Female,22.24,Current,13,1.7,8.1,Hypertension,7,High
+66,Male,20.91,Current,21,7.2,6.2,None,8,High
+79,Female,30.97,Former,4,5.7,7.7,None,7,Moderate
+67,Female,25.17,Never,16,4.0,7.7,None,7,Moderate
+75,Male,36.01,Never,20,6.9,5.9,None,3,High
+76,Female,25.74,Current,11,8.6,4.8,Hypertension,7,High
+23,Female,20.68,Current,7,7.8,4.2,Heart Disease,1,Moderate
+33,Female,31.88,Current,5,5.5,7.1,None,8,Moderate
+62,Male,28.78,Never,3,7.2,7.4,Hypertension,8,Moderate
+54,Female,29.28,Never,7,4.1,5.3,Hypertension,8,High
+21,Other,31.69,Current,16,7.9,8.5,Heart Disease,1,High
+23,Female,22.11,Current,11,8.3,7.2,Hypertension,10,Moderate
+50,Female,24.84,Never,4,1.4,8.9,None,5,Low
+56,Other,24.61,Former,11,2.4,7.5,None,1,Low
+28,Male,18.79,Never,17,2.7,5.5,Hypertension,6,Moderate
+28,Female,24.13,Never,0,1.7,7.6,None,6,Low
+26,Male,32.45,Never,0,3.9,7.9,Heart Disease,5,Moderate
+53,Other,26.73,Never,21,1.9,6.2,Heart Disease,8,High
+18,Male,18.5,Never,16,6.0,5.0,Heart Disease,6,Moderate
+53,Male,17.41,Current,12,1.0,7.1,None,3,Moderate
+47,Female,34.16,Former,19,2.7,5.6,Diabetes,7,High
+46,Male,25.03,Current,12,6.7,8.6,Hypertension,3,Moderate
+60,Female,22.13,Never,11,4.0,6.4,None,2,Low
+50,Male,24.08,Never,4,4.2,9.4,None,3,Low
+63,Other,17.82,Never,17,8.0,4.0,None,10,High
+65,Female,32.9,Former,16,9.8,7.2,None,6,Moderate
+75,Male,23.46,Never,6,5.7,9.0,Heart Disease,4,Moderate
+67,Female,32.61,Former,16,0.8,5.8,Diabetes,4,High
+50,Male,25.77,Current,15,1.0,6.8,None,9,High
+48,Female,32.93,Current,2,9.7,6.4,Hypertension,7,High
+32,Female,26.83,Never,3,6.8,6.0,None,8,Low
+55,Female,29.94,Former,13,7.5,7.3,None,7,Moderate
+26,Male,29.24,Never,13,6.8,5.2,None,10,Low
+75,Male,28.74,Never,14,1.8,6.8,Hypertension,7,High
+70,Female,27.31,Former,8,4.5,7.7,Hypertension,5,High
+25,Female,24.29,Former,18,8.0,6.7,Diabetes,3,Moderate
+66,Female,35.46,Former,9,8.7,5.6,Heart Disease,1,High
+25,Male,20.78,Never,4,2.4,8.4,None,8,Low
+62,Male,25.52,Current,2,6.0,8.0,Diabetes,10,High
+23,Female,25.58,Current,19,1.6,5.5,None,7,High
+48,Male,27.59,Never,15,9.6,5.2,None,5,Low
+58,Male,23.27,Current,10,2.5,5.7,None,2,Moderate
+63,Female,27.14,Never,4,7.3,7.8,None,7,Low
+43,Male,24.62,Former,2,2.3,7.4,None,3,Low
+75,Female,17.27,Current,3,6.2,8.1,None,7,Moderate
+66,Male,25.55,Current,2,6.6,6.5,None,4,Moderate
+30,Female,19.78,Current,11,3.3,5.7,Heart Disease,9,High
+59,Female,16.48,Never,4,8.2,8.3,None,10,Low
+63,Female,26.21,Current,2,8.9,6.2,None,3,Low
+38,Male,28.04,Former,6,8.6,7.3,Heart Disease,4,Low
+63,Female,28.24,Never,15,3.3,4.8,Hypertension,10,High
+73,Female,28.45,Never,10,7.4,6.2,None,1,Low
+68,Male,15.45,Current,3,5.6,8.4,Heart Disease,6,High
+65,Male,18.42,Former,16,5.9,6.0,None,2,Low
+57,Male,35.76,Former,10,4.8,8.1,None,5,High
+34,Female,20.05,Current,4,6.0,3.7,Hypertension,1,Moderate
+67,Female,28.68,Former,15,1.4,6.2,None,2,Moderate
+40,Female,21.93,Never,21,4.1,6.8,Diabetes,5,Moderate
+50,Female,25.91,Never,11,1.8,9.4,None,1,Low
+37,Female,22.21,Former,3,2.8,5.4,Hypertension,8,Moderate
+37,Male,28.42,Current,6,1.3,7.9,Diabetes,6,High
+27,Male,26.21,Former,13,2.1,8.5,Heart Disease,5,High
+77,Female,23.17,Former,21,7.8,6.0,None,5,Moderate
+27,Male,20.04,Former,20,5.5,6.5,None,9,Low
+23,Female,26.89,Former,20,0.2,7.2,Heart Disease,9,High
+76,Female,19.19,Current,18,7.9,4.9,Hypertension,1,High
+52,Male,27.72,Never,12,9.1,6.4,None,7,Low
+45,Female,39.16,Current,14,8.8,8.8,None,5,High
+63,Male,32.52,Former,16,8.2,7.7,Diabetes,8,High
+41,Other,29.24,Never,15,9.9,6.8,Hypertension,8,Moderate
+25,Female,25.05,Former,14,5.9,7.2,Hypertension,8,Moderate
+63,Female,15.42,Former,2,9.6,7.8,Heart Disease,7,Moderate
+28,Male,18.62,Former,19,9.5,8.1,None,3,Low
+52,Male,32.17,Current,0,3.1,6.2,None,9,High
+76,Male,21.39,Never,9,8.6,9.1,Hypertension,8,Moderate
+76,Male,21.86,Never,9,7.9,8.8,Heart Disease,3,Moderate
+40,Male,24.64,Never,21,7.8,7.9,None,3,Low
+66,Male,19.98,Never,1,9.0,5.8,Hypertension,6,Low
+55,Other,19.12,Former,10,3.8,5.6,None,4,Moderate
+47,Male,25.24,Current,7,4.0,6.5,None,7,Moderate
+26,Male,20.86,Former,2,6.4,7.1,Heart Disease,5,Low
+41,Female,21.65,Never,4,7.4,4.5,None,2,Low
+58,Female,21.44,Never,9,8.8,7.7,None,4,Low
+79,Female,28.22,Never,20,8.8,8.8,Diabetes,9,High
+18,Female,24.29,Former,8,7.2,7.8,None,9,Low
+62,Female,24.57,Never,19,9.6,6.1,None,4,Low
+70,Female,28.6,Former,16,1.8,5.9,Diabetes,8,High
+76,Female,24.76,Current,18,9.5,7.4,None,1,Low
+44,Female,24.05,Former,18,0.6,6.8,Hypertension,10,High
+25,Male,27.95,Never,15,5.6,7.6,None,8,Low
+34,Male,28.97,Never,16,0.9,7.8,None,1,Low
+70,Male,24.74,Former,3,5.7,8.5,Hypertension,8,Moderate
+72,Male,25.92,Former,15,3.9,5.4,None,5,Moderate
+57,Female,21.43,Never,1,0.8,7.3,Diabetes,9,Moderate
+25,Male,21.02,Current,16,6.5,6.5,Heart Disease,3,High
+25,Male,29.5,Former,14,7.3,6.9,Diabetes,9,High
+47,Male,27.81,Never,16,1.7,8.2,None,9,Moderate
+54,Female,27.87,Never,14,6.9,8.4,None,3,Low
+20,Male,26.96,Never,8,1.8,9.0,Heart Disease,5,High
+60,Female,25.74,Never,8,1.4,7.6,None,7,Moderate
+51,Female,29.12,Never,13,1.5,6.8,Diabetes,3,High
+18,Male,30.36,Former,10,6.0,6.6,Diabetes,10,High
+23,Female,30.24,Never,7,7.8,4.6,None,2,Low
+46,Male,24.98,Current,10,6.0,8.9,None,3,Moderate
+62,Male,32.71,Current,11,8.1,6.5,Hypertension,6,High
+69,Female,26.69,Never,5,5.9,7.7,Hypertension,5,Moderate
+44,Female,28.79,Never,14,8.0,8.0,None,1,Low
+36,Male,26.97,Current,6,9.8,5.3,Hypertension,10,High
+78,Female,26.78,Current,5,3.9,5.7,Diabetes,3,High
+46,Male,21.67,Current,9,1.5,9.2,None,2,Moderate
+37,Female,29.15,Never,2,1.4,7.4,None,6,Low
+45,Female,40.3,Never,13,6.0,6.2,Diabetes,10,High
+18,Female,23.55,Never,16,5.5,6.8,Diabetes,1,Low
+36,Female,25.87,Current,21,1.8,8.5,Heart Disease,5,High
+49,Male,23.18,Former,6,8.8,8.3,None,10,Low
+74,Female,22.96,Former,11,9.6,4.9,Heart Disease,9,High
+63,Female,33.53,Former,11,2.5,9.3,Diabetes,2,High
+66,Female,22.0,Never,16,2.1,8.4,Diabetes,7,High
+51,Male,23.03,Former,13,2.1,6.8,None,9,Moderate
+24,Male,17.25,Never,17,3.9,5.3,None,7,Low
+42,Male,21.56,Former,18,8.5,8.5,None,7,Low
+79,Male,16.62,Former,2,6.0,7.7,None,8,Low
+20,Male,28.79,Former,7,0.7,5.0,None,5,Low
+72,Male,40.06,Never,14,4.7,6.7,Heart Disease,1,High
+60,Female,23.59,Current,11,0.9,11.0,None,7,High
+35,Male,16.83,Former,10,4.1,7.0,Heart Disease,7,High
+66,Female,30.18,Never,3,4.0,6.0,None,9,Moderate
+69,Female,21.72,Never,12,6.5,5.6,Diabetes,10,High
+20,Female,32.26,Former,16,5.5,9.5,None,4,Moderate
+24,Male,24.03,Never,0,8.7,8.2,Hypertension,10,Low
+59,Female,22.21,Never,13,0.2,9.0,Hypertension,1,Moderate
+79,Female,24.57,Never,19,7.7,7.3,Heart Disease,10,High
+19,Female,29.44,Never,12,0.2,8.8,None,2,Low
+59,Female,24.32,Never,20,3.0,5.8,None,7,Moderate
+26,Female,22.92,Former,7,8.8,7.2,Heart Disease,7,Low
+58,Female,24.47,Never,0,6.9,7.4,None,7,Low
+56,Female,18.89,Former,15,1.7,8.9,Hypertension,10,High
+23,Male,27.56,Never,4,4.9,7.4,None,6,Low
+60,Female,16.21,Never,0,7.2,6.1,None,2,Low
+73,Female,23.19,Never,3,9.4,7.1,Hypertension,7,Low
+71,Female,29.45,Current,20,6.3,4.7,Hypertension,3,High
+19,Female,27.08,Current,17,0.2,3.8,Hypertension,7,High
+33,Male,28.57,Never,6,5.0,8.2,None,4,Low
+32,Other,25.16,Never,13,1.5,6.5,Diabetes,1,Moderate
+46,Male,31.58,Never,7,0.5,6.6,Heart Disease,7,High
+26,Male,30.31,Never,3,6.0,8.2,None,1,Low
+70,Male,27.82,Current,21,7.8,9.0,None,4,High
+66,Male,30.32,Never,17,0.4,7.7,None,7,High
+68,Male,29.4,Current,7,7.8,9.7,Diabetes,9,High
+30,Male,23.21,Former,7,7.1,7.7,None,4,Low
+18,Female,18.51,Former,17,7.5,7.4,Hypertension,3,Low
+74,Female,27.69,Current,10,2.4,7.3,None,4,High
+35,Male,28.34,Never,8,3.9,5.2,Hypertension,6,Moderate
+58,Female,31.17,Current,8,1.2,8.3,Diabetes,2,High
+74,Male,20.63,Never,9,2.4,3.6,None,6,Moderate
+20,Female,20.79,Current,11,3.0,6.2,None,9,Moderate
+18,Male,27.89,Former,0,3.2,7.0,None,1,Low
+18,Female,25.13,Never,10,1.8,5.9,None,10,Low
+27,Male,15.69,Current,9,1.9,6.4,None,6,Moderate
+21,Female,27.45,Never,6,9.0,9.6,Diabetes,7,Low
+68,Male,15.87,Never,7,7.8,8.5,None,7,Low
+55,Female,20.58,Current,9,3.4,6.0,None,10,High
+78,Male,32.53,Never,8,9.5,6.3,None,7,Moderate
+67,Female,34.99,Current,19,2.4,5.2,Hypertension,9,High
+77,Female,19.18,Former,11,4.1,8.0,Heart Disease,3,High
+32,Female,23.79,Former,11,8.1,6.7,None,3,Low
+35,Female,25.72,Never,5,4.4,4.2,None,7,Low
+70,Other,34.76,Never,20,2.3,7.1,None,2,Moderate
+33,Male,22.94,Current,0,3.7,7.6,Heart Disease,2,Moderate
+21,Male,23.02,Never,12,5.0,8.3,Diabetes,3,Low
+59,Male,33.55,Former,3,6.2,6.9,None,3,Low
+67,Male,23.55,Never,16,4.1,6.5,Hypertension,1,Moderate
+78,Female,29.26,Never,8,4.3,9.8,Diabetes,8,High
+75,Other,17.82,Former,6,2.6,7.0,Diabetes,6,High
+25,Other,24.61,Current,1,5.4,8.0,None,3,Low
+65,Female,16.87,Current,17,2.2,6.2,Diabetes,3,High
+70,Female,20.01,Current,8,8.7,8.0,Hypertension,10,High
+61,Female,29.86,Never,5,7.5,5.0,None,10,Moderate
+68,Female,25.24,Never,18,4.1,6.4,None,2,Low
+69,Male,23.84,Never,0,7.5,5.3,None,7,Low
+45,Female,21.61,Former,10,0.1,6.2,None,4,Low
+20,Female,24.35,Never,3,3.4,8.8,None,4,Low
+46,Male,27.07,Former,2,4.4,6.1,Diabetes,6,High
+30,Male,30.61,Never,0,4.7,8.0,Diabetes,10,Moderate
+25,Other,15.0,Current,4,7.5,9.1,None,6,Moderate
+25,Other,21.17,Current,20,9.6,7.0,None,10,Moderate
+61,Female,26.33,Current,9,3.8,8.4,Hypertension,9,High
+49,Female,24.99,Never,21,3.5,7.7,None,8,Moderate
+51,Male,27.6,Current,5,6.1,7.2,None,8,Moderate
+64,Male,26.89,Never,16,2.8,8.1,Diabetes,8,High
+51,Female,23.91,Never,1,1.4,9.6,None,3,Low
+57,Female,22.76,Never,2,9.6,6.1,None,10,Low
+23,Female,24.22,Never,0,8.1,5.7,Diabetes,10,Low
+70,Female,31.47,Former,19,9.6,5.6,Hypertension,7,High
+45,Male,21.69,Never,14,2.2,8.4,None,8,Low
+27,Female,25.17,Never,16,0.2,8.6,Hypertension,9,High
+68,Male,26.45,Former,20,4.4,6.2,Heart Disease,2,High
+63,Male,33.61,Current,7,9.3,4.0,None,1,Moderate
+21,Male,23.94,Former,15,1.4,6.1,Hypertension,10,High
+29,Male,30.49,Former,11,1.2,7.8,None,6,Moderate
+18,Female,31.91,Never,11,0.7,6.9,None,8,Moderate
+34,Male,25.17,Current,14,7.7,7.3,None,6,Moderate
+24,Male,24.4,Never,10,7.9,6.3,None,6,Low
+62,Female,23.79,Never,0,7.0,8.4,None,1,Low
+50,Female,24.17,Never,1,0.5,7.5,Diabetes,3,Low
+78,Male,29.94,Former,11,7.2,7.8,None,1,Moderate
+64,Male,26.7,Never,12,4.5,7.2,Heart Disease,5,High
+55,Male,26.72,Former,16,1.6,7.7,None,1,Low
+49,Female,19.65,Never,12,3.0,7.6,Diabetes,9,Moderate
+21,Male,20.47,Never,4,5.0,5.7,Hypertension,3,Low
+22,Male,36.65,Never,8,3.3,7.5,None,8,Low
+56,Male,24.58,Never,9,9.7,8.1,Diabetes,1,Low
+18,Female,21.47,Never,21,4.7,8.6,Diabetes,1,Low
+20,Male,32.94,Former,11,3.7,7.6,None,5,Low
+31,Female,26.97,Former,13,6.7,5.6,None,8,Low
+72,Male,28.51,Never,16,6.5,5.9,Hypertension,9,High
+46,Female,24.78,Former,7,0.0,6.4,Hypertension,6,High
+61,Male,23.84,Never,21,6.2,7.3,None,7,Low
+43,Male,24.62,Never,14,2.4,6.8,Diabetes,7,High
+28,Male,18.31,Never,18,3.8,5.4,None,7,Low
+41,Female,25.04,Never,16,7.1,5.4,None,8,Moderate
+23,Female,27.04,Never,13,5.6,4.1,Hypertension,1,Low
+65,Male,35.12,Former,0,3.7,3.0,Heart Disease,5,High
+29,Male,25.95,Never,12,1.7,6.8,None,9,Low
+41,Female,15.0,Current,2,5.1,10.2,None,5,Moderate
+78,Female,25.01,Never,13,3.2,9.5,None,2,Moderate
+54,Male,39.75,Former,15,9.1,5.6,Hypertension,7,High
+46,Male,30.01,Current,11,5.3,7.2,None,4,Moderate
+51,Female,21.28,Never,6,8.7,4.9,None,6,Low
+66,Female,28.57,Never,1,3.9,5.2,None,6,Low
+33,Female,21.64,Former,14,8.3,5.3,Heart Disease,7,Moderate
+57,Female,18.46,Current,15,0.6,6.7,None,10,High
+72,Female,23.69,Current,10,3.0,6.7,Hypertension,7,High
+53,Male,25.98,Never,15,0.8,7.4,None,10,Moderate
+45,Male,15.76,Current,17,0.3,7.9,None,1,Moderate
+26,Male,19.52,Never,11,9.2,6.5,None,8,Low
+33,Male,25.55,Never,1,7.2,7.1,None,5,Low
+76,Male,23.38,Former,19,6.3,5.5,None,8,High
+51,Male,27.55,Former,10,5.3,5.1,None,1,Low
+36,Female,19.18,Former,14,5.7,4.9,None,6,Low
+43,Male,29.21,Current,20,6.4,7.9,None,1,Moderate
+53,Male,19.34,Never,7,8.3,6.5,None,7,Low
+51,Female,34.04,Former,13,6.0,4.4,None,3,Moderate
+61,Female,16.58,Never,0,7.5,6.9,None,2,Low
+33,Female,19.82,Never,19,2.8,5.3,None,1,Low
+58,Female,27.67,Never,1,9.8,9.3,Hypertension,3,Low
+45,Female,34.15,Current,11,0.3,6.2,Heart Disease,10,High
+76,Male,27.14,Never,7,3.9,8.0,Hypertension,10,High
+27,Male,28.43,Never,0,8.8,8.5,None,1,Low
+27,Female,25.59,Former,10,1.8,5.7,Heart Disease,10,High
+46,Male,20.16,Current,20,1.4,7.1,Heart Disease,6,High
+49,Male,22.95,Current,3,3.7,7.8,None,4,Low
+60,Male,19.2,Former,6,4.3,7.2,None,10,Low
+43,Male,18.85,Never,4,9.3,7.5,Diabetes,3,Low
+74,Male,27.59,Former,2,8.4,5.1,Heart Disease,2,Moderate
+47,Male,19.66,Current,5,4.6,7.8,Diabetes,3,Moderate
+26,Female,27.16,Current,12,9.7,6.3,Hypertension,2,Moderate
+25,Female,18.73,Current,17,6.4,7.5,Hypertension,5,Moderate
+78,Male,27.04,Never,15,8.7,8.3,Heart Disease,2,Moderate
+26,Female,22.96,Never,16,2.5,7.9,None,3,Low
+76,Male,32.81,Former,15,4.9,7.5,None,4,High
+35,Female,27.18,Never,8,0.3,7.9,Diabetes,7,Moderate
+23,Female,31.93,Never,19,0.1,8.0,None,9,High
+36,Male,21.57,Never,3,7.1,9.1,None,1,Low
+56,Female,25.79,Former,15,1.2,7.0,None,7,Moderate
+44,Other,20.4,Current,2,5.5,7.2,None,2,Low
+66,Female,23.35,Current,16,7.0,8.3,None,10,High
+55,Other,24.14,Current,1,0.3,6.3,Hypertension,3,High
+42,Female,21.73,Current,4,4.5,5.1,None,9,Moderate
+57,Male,19.18,Former,8,6.8,7.7,Hypertension,8,Moderate
+78,Female,18.15,Never,15,8.9,6.7,None,4,Low
+43,Female,15.0,Former,1,3.0,5.3,Heart Disease,4,High
+27,Female,20.01,Never,5,9.7,7.7,Hypertension,4,Low
+43,Male,28.76,Never,7,8.4,9.0,Heart Disease,5,Moderate
+70,Female,17.19,Never,16,6.5,4.7,None,5,Low
+31,Male,18.39,Current,21,3.9,8.4,None,7,Moderate
+76,Female,34.81,Former,13,7.1,3.4,Diabetes,5,High
+54,Male,22.19,Current,11,8.2,6.4,Diabetes,8,High
+55,Female,27.17,Current,7,3.0,9.6,None,5,High
+37,Female,28.84,Current,18,9.9,6.5,Hypertension,4,High
+75,Male,28.95,Never,2,9.1,7.1,Hypertension,4,Low
+20,Female,17.58,Current,2,4.9,8.1,None,8,Low
+36,Male,24.3,Current,4,7.2,4.6,Hypertension,2,Moderate
+43,Other,17.09,Current,5,5.2,7.1,None,3,Low
+47,Female,38.22,Never,10,7.6,7.1,None,4,Moderate
+47,Male,17.21,Never,20,8.3,9.6,Diabetes,7,High
+27,Male,20.05,Current,14,0.2,5.3,None,2,Moderate
+31,Male,20.09,Never,8,0.8,6.5,Diabetes,5,Moderate
+23,Male,17.72,Never,4,3.4,5.7,Diabetes,7,Moderate
+53,Female,32.53,Never,14,9.2,5.6,Heart Disease,10,High
+39,Female,38.1,Never,5,4.0,8.6,None,5,Moderate
+53,Male,23.03,Never,21,8.9,7.0,None,10,Low
+54,Female,18.63,Current,10,4.6,6.2,None,7,Moderate
+61,Male,15.0,Current,12,2.9,6.3,Hypertension,8,High
+51,Female,24.23,Current,19,9.0,6.2,None,3,Moderate
+58,Male,23.85,Never,6,5.6,6.3,Diabetes,10,Moderate
+54,Female,22.11,Never,10,3.6,5.2,None,3,Low
+58,Female,26.65,Never,11,0.4,6.6,None,2,Low
+56,Male,27.55,Never,5,1.1,6.5,Diabetes,1,Moderate
+37,Female,27.18,Never,1,1.4,5.9,Diabetes,7,Moderate
+33,Other,23.86,Current,6,3.6,7.2,None,7,Low
+66,Male,19.77,Current,2,6.1,7.3,Hypertension,2,Moderate
+39,Male,28.96,Former,14,3.1,6.2,None,9,Moderate
+52,Female,25.57,Never,0,0.7,6.8,Diabetes,3,Moderate
+30,Male,30.12,Never,6,2.6,10.0,None,7,Moderate
+44,Male,29.61,Never,19,4.1,10.0,Hypertension,6,High
+50,Male,18.11,Never,12,9.9,5.5,None,6,Low
+56,Female,18.04,Former,14,3.9,5.7,None,8,Moderate
+50,Male,21.57,Never,14,0.9,5.5,Diabetes,10,High
+40,Male,20.01,Former,6,5.8,8.5,None,8,Low
+77,Female,29.43,Current,13,9.2,6.4,None,10,High
+49,Female,27.33,Never,4,7.9,7.3,None,9,Low
+68,Female,31.22,Never,13,8.4,9.8,None,4,Moderate
+63,Male,27.56,Never,15,9.3,7.0,Diabetes,6,Moderate
+52,Female,26.58,Never,19,6.4,8.0,None,2,Low
+72,Female,31.74,Former,20,9.9,7.7,Diabetes,10,High
+25,Male,27.94,Current,0,0.3,6.2,Diabetes,10,High
+75,Female,25.85,Current,6,8.3,8.5,None,9,High
+70,Female,33.2,Former,12,8.6,5.8,Diabetes,8,High
+49,Male,26.1,Never,7,9.2,8.9,None,9,Low
+63,Male,23.92,Never,13,4.8,6.2,None,8,Moderate
+50,Female,21.14,Never,18,7.9,6.3,None,3,Low
+34,Male,29.16,Never,5,2.0,5.5,None,3,Low
+67,Male,31.93,Current,19,6.0,5.7,None,6,High
+33,Male,25.24,Never,19,3.6,6.4,None,5,Low
+37,Male,32.3,Never,20,6.0,3.6,Diabetes,8,High
+50,Male,15.26,Never,1,6.8,6.7,Hypertension,8,Moderate
+69,Female,25.21,Never,6,3.5,6.3,Heart Disease,10,High
+41,Male,25.29,Current,2,2.2,8.1,Hypertension,8,High
+48,Male,21.72,Never,2,3.2,7.6,Hypertension,1,Low
+20,Female,37.9,Never,1,6.6,6.0,None,4,Low
+25,Male,25.16,Never,9,6.8,6.4,Hypertension,4,Low
+21,Female,23.38,Current,1,7.4,6.7,None,7,Low
+22,Male,25.64,Former,6,1.3,9.1,Heart Disease,4,High
+71,Male,15.09,Former,21,8.2,5.8,Heart Disease,10,High
+70,Male,21.55,Never,19,6.9,6.0,None,3,Moderate
+68,Male,30.61,Never,20,0.3,5.4,Hypertension,5,High
+21,Male,22.23,Current,0,3.4,4.9,Hypertension,9,Moderate
+22,Female,21.19,Never,14,4.7,7.4,Hypertension,4,Low
+35,Male,32.31,Never,13,3.6,7.3,None,1,Low
+53,Female,32.47,Former,2,1.2,8.8,Hypertension,4,High
+38,Female,28.19,Never,19,2.1,8.5,Diabetes,4,Moderate
+48,Male,23.13,Never,8,0.2,10.4,None,7,Moderate
+28,Female,24.25,Current,21,0.9,6.9,None,8,High
+63,Male,21.32,Never,2,2.7,6.6,None,6,Low
+37,Male,20.33,Never,14,8.2,5.2,Heart Disease,5,Moderate
+22,Male,20.07,Never,2,5.3,8.0,None,6,Low
+64,Female,22.29,Former,20,4.2,7.2,None,2,Low
+73,Female,20.12,Never,13,6.6,7.9,None,2,Low
+18,Male,17.37,Never,1,5.4,5.4,Diabetes,7,Low
+45,Female,26.64,Former,4,1.3,7.5,Diabetes,9,High
+69,Female,26.72,Former,7,2.2,7.3,None,6,Moderate
+61,Male,34.34,Current,0,2.2,7.2,None,1,Moderate
+71,Female,22.02,Never,0,6.0,6.0,Diabetes,10,High
+43,Female,27.04,Never,20,4.6,8.7,None,4,Low
+41,Female,27.13,Former,21,3.9,9.9,None,8,High
+61,Other,24.18,Former,11,5.6,5.4,Heart Disease,9,High
+27,Male,29.37,Never,19,9.7,8.0,None,10,Low
+32,Male,29.53,Former,14,3.1,3.0,None,2,Moderate
+55,Female,27.2,Never,0,5.2,7.9,None,2,Low
+59,Male,24.17,Current,15,4.8,4.4,Diabetes,7,High
+25,Male,23.64,Current,0,7.2,6.3,Diabetes,8,Moderate
+49,Other,18.39,Never,17,7.3,5.2,None,9,Moderate
+40,Male,21.31,Current,8,7.3,6.7,Hypertension,6,Moderate
+49,Male,22.27,Current,3,2.0,8.2,Heart Disease,2,High
+77,Female,19.66,Never,5,4.5,4.4,Diabetes,8,High
+22,Male,27.79,Never,15,8.1,6.5,None,7,Low
+79,Male,31.72,Former,18,3.8,6.3,None,5,High
+45,Other,20.78,Never,12,9.8,9.2,Heart Disease,7,Moderate
+65,Male,26.97,Never,3,3.6,7.6,None,3,Low
+44,Male,20.12,Never,19,5.0,5.4,None,9,Moderate
+37,Male,23.91,Current,17,4.7,6.3,None,1,Moderate
+65,Female,21.91,Never,9,4.3,9.2,Diabetes,9,High
+60,Male,28.63,Current,12,8.5,8.0,None,9,Moderate
+26,Female,21.97,Never,21,1.6,5.7,None,7,Low
+61,Male,30.76,Never,8,5.7,6.6,Hypertension,9,High
+64,Male,24.22,Current,0,6.2,6.7,None,10,Moderate
+42,Female,22.12,Never,3,8.5,6.2,None,2,Low
+75,Female,18.98,Never,13,6.1,4.6,None,6,Moderate
+57,Other,26.82,Never,21,9.6,6.1,None,7,Moderate
+38,Male,30.16,Former,16,8.7,8.9,Heart Disease,10,High
+18,Female,26.92,Never,13,3.5,6.5,None,8,Low
+59,Female,37.14,Never,7,8.6,6.9,Diabetes,6,High
+30,Male,32.93,Never,9,9.6,7.2,None,6,Low
+64,Male,23.9,Never,0,2.6,10.1,None,2,Low
+50,Female,23.85,Never,8,6.1,7.0,None,4,Low
+46,Male,27.94,Former,13,2.8,8.5,None,5,Moderate
+28,Female,21.14,Never,19,6.5,6.2,None,9,Low
+62,Other,31.56,Never,20,0.9,6.6,None,9,High
+28,Male,27.38,Former,18,7.3,7.0,Heart Disease,7,High
+43,Male,26.83,Former,0,4.2,5.9,None,2,Low
+69,Male,29.07,Never,17,5.9,6.7,Heart Disease,8,High
+75,Male,34.46,Never,4,0.3,8.2,None,5,Moderate
+79,Male,26.39,Never,13,7.0,5.9,None,7,Moderate
+77,Female,24.91,Current,20,5.0,7.0,Hypertension,5,High
+52,Male,33.35,Never,19,6.3,8.0,None,8,Moderate
+30,Female,30.53,Never,14,3.2,5.8,None,3,Moderate
+70,Male,23.83,Never,6,1.5,8.5,None,2,Low
+67,Male,25.53,Never,11,4.4,7.1,None,3,Low
+79,Male,26.52,Never,15,9.4,6.8,Diabetes,10,High
+58,Female,27.38,Never,11,2.3,4.2,None,1,Moderate
+26,Male,18.45,Former,8,6.8,6.5,Heart Disease,3,Moderate
+49,Male,17.48,Former,8,0.5,7.5,None,4,Low
+45,Female,20.89,Former,13,7.2,9.4,None,9,Low
+70,Female,20.48,Current,0,2.4,7.8,None,4,Moderate
+42,Male,22.15,Never,21,4.5,8.6,None,9,Low
+38,Female,28.8,Current,2,3.7,5.3,Heart Disease,10,High
+22,Male,24.62,Former,21,1.1,6.8,Diabetes,7,High
+69,Male,26.52,Current,0,3.5,8.7,None,4,Moderate
+64,Female,19.13,Former,11,3.5,5.8,None,6,Moderate
+20,Male,23.1,Never,9,5.2,8.4,Diabetes,7,Moderate
+44,Male,28.55,Never,12,9.7,8.0,None,2,Low
+47,Female,28.59,Never,9,4.7,7.4,Hypertension,9,Moderate
+47,Male,21.73,Never,19,9.1,6.5,None,5,Low
+74,Female,26.34,Never,0,4.6,5.6,None,9,Moderate
+27,Female,36.93,Never,21,1.1,9.5,None,7,High
+36,Female,25.41,Never,15,2.3,7.9,None,9,Moderate
+29,Female,21.9,Current,17,4.1,7.5,Heart Disease,1,High
+33,Female,24.6,Former,3,3.3,6.4,Hypertension,1,Low
+74,Other,25.98,Former,1,8.7,7.1,Heart Disease,2,Low
+76,Male,24.71,Never,8,6.8,7.2,Diabetes,9,Moderate
+20,Male,25.34,Former,7,5.8,7.6,None,10,Low
+57,Female,17.99,Current,17,4.9,8.0,None,10,High
+32,Female,20.49,Former,19,4.0,5.9,None,4,Low
+29,Male,24.72,Former,9,6.1,4.9,Diabetes,3,Moderate
+36,Female,24.64,Never,16,1.2,7.1,None,4,Low
+30,Male,22.56,Never,1,1.6,4.6,Heart Disease,9,High
+48,Female,24.58,Former,16,3.0,6.5,Hypertension,3,Moderate
+79,Male,25.82,Current,2,1.7,6.3,Hypertension,6,High
+54,Male,30.12,Never,14,6.8,7.7,None,7,Moderate
+62,Male,24.98,Never,8,0.2,9.8,Hypertension,4,Moderate
+48,Male,27.58,Never,9,1.6,4.3,Hypertension,5,High
+18,Male,22.68,Never,6,9.0,10.2,Hypertension,7,Low
+23,Male,28.47,Current,8,10.0,6.7,None,8,Low
+34,Male,27.45,Former,19,4.9,7.5,Hypertension,2,Moderate
+33,Male,30.0,Never,17,5.0,5.0,None,6,Moderate
+70,Male,29.21,Never,7,7.7,8.4,Hypertension,2,Moderate
+70,Male,28.56,Never,6,0.4,7.1,Hypertension,1,Moderate
+70,Male,24.99,Never,11,4.3,6.9,None,7,Moderate
+57,Male,26.77,Former,15,1.0,4.3,Diabetes,5,High
+52,Male,31.03,Current,4,4.0,7.1,None,3,Moderate
+58,Male,22.11,Former,15,9.8,8.2,Hypertension,1,Low
+43,Male,22.23,Never,20,7.5,6.7,Hypertension,10,Moderate
+59,Female,26.44,Former,18,9.9,8.6,Hypertension,9,High
+67,Other,27.66,Former,12,7.5,8.6,Diabetes,10,High
+65,Female,21.21,Never,7,6.1,6.1,None,2,Low
+56,Female,25.11,Former,7,7.5,9.2,None,1,Low
+21,Female,25.01,Former,16,6.6,7.1,Hypertension,3,Low
+62,Male,15.0,Current,10,4.6,7.1,None,2,Moderate
+40,Female,24.36,Never,2,2.9,7.1,None,5,Low
+64,Female,24.68,Never,14,5.2,7.1,None,7,Low
+51,Female,24.67,Never,3,2.6,3.3,None,2,Low
+72,Female,32.86,Never,21,4.9,6.7,Heart Disease,4,High
+38,Male,19.18,Never,9,1.5,5.1,None,6,Moderate
+75,Female,21.21,Current,7,5.7,9.3,None,4,Moderate
+70,Female,15.0,Never,1,2.5,9.2,Heart Disease,5,High
+38,Male,23.0,Never,3,2.9,8.2,Heart Disease,6,Moderate
+47,Female,23.44,Current,20,5.0,6.7,None,10,High
+50,Male,22.85,Former,11,1.6,5.6,Heart Disease,4,High
+65,Other,31.26,Never,19,9.6,6.1,None,1,Low
+60,Female,29.98,Former,21,4.5,9.7,Diabetes,9,High
+70,Male,25.9,Never,1,3.5,6.0,None,6,Low
+40,Female,23.57,Never,8,0.3,3.7,None,5,Low
+49,Male,30.84,Former,18,8.4,8.4,None,8,Moderate
+44,Female,25.4,Never,10,6.3,9.1,Diabetes,10,Moderate
+74,Female,21.24,Never,11,4.2,9.3,None,2,Low
+36,Female,16.58,Never,12,2.5,8.5,None,9,Moderate
+54,Female,23.21,Current,15,7.5,8.7,Hypertension,7,High
+25,Male,29.42,Never,20,9.5,7.1,None,6,Low
+70,Male,37.34,Former,19,3.8,4.1,Heart Disease,9,High
+41,Male,25.82,Never,13,1.3,7.0,None,4,Low
+39,Male,21.52,Former,12,1.1,7.9,None,8,Moderate
+54,Male,19.34,Never,7,0.1,6.8,None,6,Low
+48,Male,28.37,Never,2,7.4,6.7,None,10,Low
+70,Male,16.32,Former,15,9.8,5.7,None,5,Low
+50,Male,28.36,Former,0,9.9,5.6,None,8,Low
+50,Female,29.75,Never,15,7.8,9.6,Hypertension,5,Moderate
+24,Male,27.77,Never,10,1.6,9.6,None,4,Low
+19,Female,24.36,Never,17,9.8,7.0,None,4,Low
+42,Male,28.44,Never,20,3.3,7.4,Diabetes,10,High
+79,Male,26.39,Former,12,3.3,5.6,None,9,High
+74,Female,21.45,Never,12,6.9,7.9,Hypertension,3,Moderate
+56,Male,35.12,Former,10,0.5,9.5,Heart Disease,9,High
+57,Male,23.67,Never,8,8.3,4.9,None,6,Low
+42,Female,29.53,Never,1,10.0,7.6,Hypertension,2,Low
+29,Male,15.0,Never,0,7.8,7.8,Heart Disease,8,Low
+18,Male,32.14,Never,15,7.8,7.7,Hypertension,2,Low
+39,Female,33.14,Never,20,3.9,9.3,Heart Disease,9,High
+37,Male,25.66,Current,1,0.7,9.9,None,5,Moderate
+29,Female,28.41,Never,7,7.9,6.7,Hypertension,10,Moderate
+34,Male,28.4,Current,13,6.0,7.9,None,5,Moderate
+19,Other,22.16,Never,15,9.1,7.1,None,1,Low
+55,Female,28.35,Never,16,1.2,6.1,Heart Disease,8,High
+75,Other,21.3,Never,15,3.1,7.4,None,8,Moderate
+60,Female,22.33,Never,1,3.6,7.9,Heart Disease,4,Low
+45,Male,31.36,Former,5,6.8,7.3,Hypertension,3,Low
+44,Female,30.57,Current,10,7.9,5.8,Heart Disease,9,High
+37,Male,21.83,Former,1,9.6,6.4,Heart Disease,8,Moderate
+26,Female,21.69,Former,7,3.0,6.4,Hypertension,3,Low
+55,Female,22.14,Never,8,4.9,5.8,Heart Disease,8,Moderate
+53,Male,29.31,Never,21,0.3,7.4,Diabetes,3,High
+18,Female,20.3,Current,6,2.5,7.6,Hypertension,2,Low
+43,Male,27.35,Never,21,3.7,8.4,Hypertension,7,Moderate
+35,Female,29.38,Never,15,5.9,5.8,None,9,Moderate
+28,Female,25.04,Current,15,4.7,6.2,None,10,High
+61,Male,30.75,Current,18,3.6,9.2,None,5,High
+50,Female,23.92,Former,18,6.2,6.8,None,2,Low
+57,Female,24.39,Never,4,8.3,7.0,None,6,Low
+62,Male,20.42,Current,9,2.4,6.8,None,7,Moderate
+78,Female,30.79,Never,11,3.4,8.6,Hypertension,10,High
+67,Male,21.51,Never,21,7.0,8.6,Hypertension,2,Moderate
+56,Female,27.32,Never,0,7.8,8.6,Heart Disease,7,Moderate
+72,Male,25.13,Current,10,8.3,7.0,Heart Disease,6,High
+47,Female,20.03,Current,4,2.1,5.8,Heart Disease,6,High
+79,Female,22.33,Former,4,5.4,9.7,Hypertension,1,Moderate
+65,Male,32.69,Never,16,9.0,8.2,None,1,Low
+58,Male,26.55,Never,4,3.9,6.4,Heart Disease,7,High
+74,Female,20.25,Never,17,4.3,9.0,None,2,Low
+49,Female,27.09,Current,21,9.8,6.3,None,7,High
+62,Male,24.74,Never,17,1.1,9.0,None,1,Low
+35,Male,43.0,Never,3,7.1,9.1,Hypertension,9,High
+77,Male,26.98,Former,3,8.5,5.7,Hypertension,4,Moderate
+56,Other,23.52,Never,9,1.5,7.8,None,5,Low
+66,Male,32.88,Current,12,7.1,8.1,Diabetes,4,High
+46,Female,15.93,Never,17,4.7,10.7,None,5,Moderate
+71,Female,25.99,Current,9,8.5,6.0,None,6,Moderate
+22,Female,35.87,Never,3,9.1,9.0,None,7,Low
+25,Male,24.9,Never,21,8.7,7.0,None,7,Low
+49,Male,16.49,Never,19,0.6,5.3,Diabetes,10,High
+63,Female,23.44,Never,14,7.6,6.8,None,2,Low
+68,Female,33.06,Former,15,9.2,7.0,None,9,High
+45,Male,27.46,Never,20,6.2,5.5,None,7,Moderate
+58,Male,21.14,Never,10,6.0,7.4,Diabetes,4,Low
+52,Male,21.94,Former,3,0.5,8.3,Heart Disease,10,High
+77,Male,22.59,Never,13,8.6,7.3,Hypertension,8,Low
+58,Male,27.38,Former,9,0.5,6.2,Hypertension,2,High
+43,Female,32.46,Former,17,3.1,6.8,Heart Disease,2,High
+78,Male,30.97,Never,16,9.3,7.0,None,7,Moderate
+24,Female,27.87,Current,10,9.5,7.3,None,8,Low
+79,Male,18.58,Never,8,9.9,8.6,None,1,Low
+27,Male,18.59,Never,9,4.8,7.4,None,7,Low
+35,Female,28.27,Never,13,1.8,5.0,None,6,Moderate
+68,Male,18.5,Current,14,4.9,6.2,None,10,High
+63,Female,24.33,Former,11,1.0,7.2,None,8,Moderate
+78,Male,27.08,Former,11,8.7,8.6,None,10,Moderate
+64,Female,19.58,Current,21,5.6,8.8,None,1,Moderate
+57,Female,20.17,Never,5,4.0,9.5,None,8,Low
+39,Female,25.01,Current,3,0.8,7.2,Diabetes,4,High
+18,Male,28.12,Former,17,4.1,8.1,Diabetes,6,High
+25,Male,31.02,Current,20,8.7,5.0,None,9,High
+36,Male,28.66,Current,13,7.0,7.6,None,9,Moderate
+20,Female,25.88,Current,8,0.8,5.5,None,3,Moderate
+49,Male,21.62,Never,7,1.6,6.9,None,3,Low
+66,Male,19.93,Current,10,3.9,11.0,None,8,High
+77,Male,22.84,Current,1,1.0,7.4,None,9,High
+48,Male,27.63,Former,11,9.3,5.8,Diabetes,7,High
+72,Male,27.25,Never,5,6.5,7.6,Diabetes,1,Low
+79,Male,15.0,Current,5,0.9,6.3,Diabetes,2,High
+71,Male,21.41,Never,12,7.9,5.7,Hypertension,8,Moderate
+46,Female,31.76,Never,21,3.7,9.9,Diabetes,8,High
+38,Male,25.91,Former,4,2.4,8.5,Diabetes,9,Moderate
+78,Male,18.13,Never,20,5.7,7.5,Heart Disease,6,High
+32,Female,37.75,Former,11,0.1,6.5,Diabetes,5,High
+43,Female,25.35,Never,21,4.7,6.6,Diabetes,2,Moderate
+22,Male,27.5,Former,8,8.4,9.2,Diabetes,8,Moderate
+67,Female,27.58,Current,21,9.3,7.4,Hypertension,10,High
+58,Other,23.59,Never,14,3.4,3.0,None,1,Moderate
+23,Female,21.72,Former,14,6.4,10.4,None,5,Low
+31,Female,36.53,Never,12,2.3,7.3,None,4,Moderate
+52,Female,30.72,Current,9,5.6,7.5,None,8,High
+51,Male,29.77,Current,11,2.5,8.5,None,8,High
+67,Male,28.5,Never,18,5.7,7.7,None,3,Low
+34,Female,20.28,Former,17,1.7,8.0,None,10,Moderate
+75,Other,32.14,Former,0,9.4,6.4,Heart Disease,2,Moderate
+45,Male,21.12,Former,15,8.9,5.3,None,8,Moderate
+69,Male,26.97,Former,18,3.4,7.4,None,8,Moderate
+32,Female,16.98,Never,16,7.8,9.0,None,2,Low
+20,Male,15.0,Former,10,1.0,6.1,None,7,Moderate
+21,Female,27.16,Never,7,7.4,6.0,Hypertension,3,Low
+41,Female,21.29,Never,14,2.8,8.7,Hypertension,3,Moderate
+77,Female,15.16,Current,14,1.4,6.4,None,1,High
+21,Female,28.31,Never,8,6.8,6.4,None,8,Low
+40,Female,36.52,Former,8,4.7,6.5,None,9,Moderate
+24,Female,32.73,Never,8,5.3,6.9,Hypertension,6,Low
+75,Female,24.16,Current,0,5.2,4.8,Heart Disease,8,High
+59,Female,25.55,Former,0,0.6,6.2,Heart Disease,4,High
+65,Female,30.12,Never,1,0.5,7.3,None,6,Moderate
+62,Male,31.34,Never,9,6.0,7.3,Diabetes,8,High
+58,Female,23.71,Never,11,6.2,8.6,Diabetes,5,Moderate
+65,Male,25.68,Current,8,0.5,9.6,Diabetes,7,High
+18,Female,27.06,Former,21,3.8,9.1,None,2,Low
+71,Female,28.38,Never,4,6.1,8.3,None,6,Low
+63,Male,24.81,Former,8,6.6,6.8,None,9,Moderate
+63,Male,24.88,Never,5,8.3,6.1,None,8,Low
+42,Male,32.68,Never,6,4.2,7.0,Hypertension,4,Moderate
+67,Female,31.79,Never,12,5.5,7.8,None,6,Low
+41,Male,27.98,Never,6,5.8,8.2,None,7,Low
+21,Male,34.44,Former,6,3.1,7.9,Diabetes,10,High
+74,Female,23.49,Current,14,0.5,6.8,None,9,High
+32,Female,33.94,Current,18,0.0,8.1,Heart Disease,9,High
+24,Male,28.32,Current,4,8.4,8.8,Diabetes,8,High
+56,Male,42.51,Never,2,2.0,8.2,Diabetes,4,High
+32,Other,19.3,Never,5,6.3,7.0,Diabetes,4,Low
+71,Female,21.92,Former,12,5.8,5.8,None,5,Moderate
+45,Female,27.68,Current,21,4.0,5.8,None,5,High
+18,Male,27.57,Former,3,8.3,6.0,Heart Disease,10,Moderate
+77,Male,35.64,Never,0,7.0,7.4,None,9,Moderate
+49,Male,22.02,Former,11,0.2,7.7,None,9,Moderate
+34,Female,30.21,Current,21,7.8,5.0,Hypertension,7,High
+59,Male,31.54,Current,12,5.1,6.3,None,2,Moderate
+50,Male,29.16,Current,20,3.5,7.3,None,2,High
+19,Female,20.5,Never,14,7.3,5.7,None,3,Low
+65,Female,32.82,Never,0,6.9,7.6,None,7,Low
+42,Female,31.89,Never,9,3.1,6.6,Hypertension,4,Moderate
+61,Male,28.62,Never,16,9.8,6.0,None,7,Moderate
+73,Female,26.56,Current,11,6.5,7.1,None,9,High
+55,Male,26.68,Former,4,6.1,7.5,None,4,Low
+59,Male,25.09,Never,3,0.7,5.8,Hypertension,10,High
+33,Female,28.83,Never,14,2.8,6.7,None,6,Low
+32,Male,25.66,Former,10,4.5,7.7,None,9,Low
+43,Female,21.09,Former,12,6.3,5.9,Diabetes,1,Low
+70,Female,20.05,Never,8,5.1,4.7,None,3,Low
+50,Other,21.59,Current,7,7.6,4.8,Diabetes,10,High
+39,Male,26.66,Never,14,2.6,6.4,None,9,Moderate
+66,Male,25.36,Never,0,7.0,5.2,None,6,Low
+70,Male,26.62,Never,9,8.2,6.5,None,1,Low
+73,Male,28.1,Former,8,7.7,9.3,Heart Disease,1,High
+36,Male,22.24,Former,17,7.7,5.1,None,5,Low
+61,Male,33.12,Current,16,8.9,6.6,None,9,High
+54,Female,24.11,Never,9,0.8,10.0,Hypertension,4,Moderate
+45,Female,23.25,Current,5,7.0,7.6,None,9,Low
+42,Female,28.01,Former,5,9.7,6.5,Diabetes,6,Moderate
+25,Male,15.95,Never,4,5.7,6.8,Heart Disease,2,Low
+35,Male,21.39,Never,6,2.2,7.6,Hypertension,6,Low
+52,Male,30.6,Never,16,10.0,9.4,None,4,Low
+72,Male,16.47,Current,0,1.7,6.3,None,3,Moderate
+71,Male,31.31,Never,0,3.4,5.9,Heart Disease,7,High
+29,Other,33.36,Never,11,1.7,5.1,None,3,Moderate
+60,Male,23.58,Former,4,4.6,7.1,None,10,Low
+23,Male,27.02,Current,18,4.2,5.0,Heart Disease,9,High
+59,Female,31.32,Former,16,4.9,6.4,Heart Disease,8,High
+39,Female,23.07,Current,16,9.3,5.7,None,1,Low
+45,Female,30.01,Never,10,4.8,8.5,None,10,Moderate
+62,Male,22.01,Current,9,5.1,6.3,Hypertension,5,High
+44,Female,23.02,Never,9,8.9,7.6,Diabetes,8,Moderate
+68,Male,21.34,Never,4,8.2,4.8,None,2,Low
+51,Male,27.28,Current,12,2.4,7.2,None,8,High
+79,Female,31.52,Never,18,0.1,5.3,None,4,High
+57,Female,24.54,Never,5,6.3,6.4,None,8,Low
+36,Male,18.89,Former,1,8.4,10.1,None,3,Low
+66,Female,19.87,Never,12,5.5,8.3,Diabetes,10,Moderate
+43,Male,27.55,Never,8,2.1,6.8,None,8,Low
+51,Male,35.09,Former,17,7.4,11.0,None,5,High
+26,Male,27.55,Current,18,6.7,5.7,Diabetes,5,High
+25,Female,23.49,Current,20,5.7,8.6,None,1,Moderate
+53,Male,29.48,Never,8,8.6,4.9,None,3,Low
+29,Female,24.25,Former,19,7.8,6.7,Heart Disease,8,High
+79,Male,23.53,Current,2,6.7,5.1,None,9,High
+71,Female,20.52,Never,8,6.6,7.4,Heart Disease,10,High
+61,Female,32.82,Never,5,6.6,7.1,None,1,Low
+63,Male,15.0,Never,20,5.3,6.6,None,3,Moderate
+54,Male,29.65,Former,13,4.6,8.5,Hypertension,8,High
+21,Male,23.09,Never,8,7.1,6.2,None,4,Low
+42,Female,23.37,Former,3,6.1,7.5,Hypertension,3,Low
+48,Male,34.3,Current,17,4.9,8.1,None,3,High
+74,Female,21.79,Never,14,1.3,4.9,Hypertension,10,High
+31,Male,21.96,Former,18,7.0,6.0,None,9,Low
+48,Female,24.82,Never,9,6.5,7.1,Diabetes,1,Low
+39,Female,27.65,Never,3,3.4,7.9,Hypertension,9,Low
+26,Female,23.2,Current,7,3.6,9.0,None,6,Low
+24,Other,17.32,Never,13,2.5,6.7,None,9,Low
+40,Male,21.0,Current,5,9.6,6.6,None,7,Low
+23,Female,32.16,Former,1,8.6,5.8,Hypertension,7,Moderate
+22,Male,25.89,Never,18,5.6,7.5,None,6,Low
+39,Male,27.85,Never,11,4.0,6.6,Hypertension,8,Moderate
+30,Female,24.14,Never,8,7.4,6.6,None,9,Low
+52,Female,22.07,Current,12,5.3,6.9,None,6,Moderate
+19,Female,34.22,Former,16,9.8,7.8,Diabetes,2,Moderate
+36,Male,24.52,Never,0,0.6,6.2,None,1,Low
+46,Male,23.19,Former,9,0.3,5.9,None,5,Moderate
+77,Male,31.2,Former,5,5.7,7.6,Hypertension,5,High
+57,Female,21.74,Current,2,2.0,3.0,Diabetes,9,High
+72,Male,22.41,Never,0,6.0,6.2,None,1,Low
+39,Male,25.55,Never,9,7.8,5.4,None,9,Low
+45,Male,25.5,Never,11,1.4,8.7,None,1,Low
+44,Male,26.85,Never,11,4.4,6.4,Hypertension,5,Moderate
+73,Male,36.38,Never,17,6.9,6.2,None,5,High
+77,Male,27.25,Never,10,8.3,6.9,Hypertension,6,Moderate
+77,Female,15.0,Never,12,5.0,6.2,Diabetes,1,Moderate
+64,Female,27.2,Never,17,2.1,6.4,Heart Disease,8,High
+49,Male,25.7,Never,14,5.9,7.1,None,2,Low
+51,Female,25.73,Current,20,4.5,6.4,None,8,High
+78,Female,26.78,Former,4,7.7,6.4,None,6,Low
+35,Male,25.35,Never,17,5.6,5.6,None,9,Low
+39,Male,25.23,Former,15,2.8,5.4,None,10,High
+73,Male,28.69,Never,12,7.5,7.1,Heart Disease,9,High
+41,Male,22.68,Current,0,5.2,7.4,None,5,Low
+32,Female,20.57,Former,11,1.8,5.0,None,5,Low
+52,Other,41.22,Never,18,5.6,8.1,Hypertension,7,High
+38,Male,21.78,Current,14,9.5,8.1,Heart Disease,7,High
+73,Female,26.02,Current,0,7.1,8.4,None,8,Moderate
+74,Male,17.72,Current,6,3.0,7.4,Diabetes,5,High
+36,Female,26.11,Never,12,7.1,7.9,Diabetes,5,Low
+50,Female,20.65,Never,17,2.8,10.1,None,2,Low
+79,Male,23.2,Former,9,5.4,6.6,Hypertension,2,Moderate
+64,Male,30.93,Never,18,5.3,5.5,None,9,High
+31,Female,27.95,Former,17,2.5,4.9,None,10,High
+54,Other,28.46,Current,5,3.5,9.5,None,7,High
+56,Male,16.29,Never,4,9.4,9.5,None,4,Low
+58,Male,35.05,Never,19,2.5,5.7,Diabetes,1,High
+19,Male,19.3,Never,12,8.0,6.0,Diabetes,1,Low
+36,Female,33.45,Never,18,6.7,6.5,None,7,Moderate
+70,Female,30.81,Former,20,5.3,8.7,Hypertension,7,High
+32,Female,28.5,Former,9,1.4,5.2,None,3,Moderate
+36,Female,21.05,Never,1,2.0,4.2,None,2,Low
+37,Female,26.29,Former,19,1.8,10.0,Hypertension,1,High
+28,Female,23.05,Former,12,5.9,7.4,None,7,Low
+27,Male,25.65,Former,2,9.7,7.6,Diabetes,7,Low
+39,Female,24.2,Never,11,8.8,6.7,None,4,Low
+72,Male,15.0,Former,0,0.3,7.7,Diabetes,8,High
+18,Male,31.33,Former,6,2.7,4.9,None,9,Moderate
+35,Female,25.08,Never,7,1.6,5.8,None,6,Low
+21,Female,22.98,Former,9,9.8,7.1,Diabetes,3,Low
+52,Other,22.59,Current,12,2.4,3.8,None,1,Moderate
+33,Male,27.36,Never,18,2.0,6.6,None,8,Moderate
+67,Female,20.85,Former,7,6.2,6.5,Diabetes,6,Moderate
+54,Female,15.0,Current,16,5.6,6.6,None,4,High
+66,Male,27.62,Current,20,2.3,6.2,None,1,High
+57,Male,28.2,Never,16,6.7,5.6,None,9,Moderate
+45,Female,24.46,Former,5,1.0,4.4,Hypertension,10,High
+71,Male,19.53,Current,14,0.2,7.2,Hypertension,5,High
+47,Female,25.96,Former,6,0.8,6.6,Diabetes,3,High
+76,Male,17.88,Never,10,3.6,5.1,Hypertension,7,High
+79,Male,20.16,Never,13,9.8,7.1,None,9,Low
+54,Female,21.6,Current,6,5.5,6.6,None,6,Moderate
+59,Male,29.89,Never,0,7.5,6.4,None,1,Low
+33,Female,23.61,Never,18,3.2,4.0,Diabetes,2,Moderate
+68,Female,23.17,Never,16,7.2,8.0,None,1,Low
+59,Male,35.66,Current,2,9.7,5.3,Hypertension,5,High
+73,Female,27.33,Never,8,3.6,7.1,Hypertension,5,Moderate
+34,Female,27.26,Current,5,10.0,5.9,Diabetes,6,High
+66,Female,23.58,Former,21,6.4,6.5,None,8,Moderate
+47,Female,22.4,Current,20,7.5,8.6,None,2,Moderate
+29,Female,15.0,Current,15,2.5,7.7,Heart Disease,10,High
+28,Female,30.54,Never,9,6.4,8.6,Hypertension,3,Low
+52,Male,27.83,Former,1,5.1,7.5,None,6,Low
+37,Female,24.57,Never,5,9.6,7.6,Diabetes,3,Low
+24,Female,24.79,Current,2,9.0,4.5,Heart Disease,4,Moderate
+44,Female,29.33,Never,17,4.0,6.6,None,9,Moderate
+58,Female,17.42,Former,1,9.5,6.7,Heart Disease,1,Low
+37,Male,22.43,Current,14,8.8,8.7,None,5,Moderate
+77,Female,19.59,Never,20,5.9,6.3,Heart Disease,6,High
+66,Other,34.71,Current,6,0.8,7.4,None,6,High
+49,Male,30.05,Never,15,1.6,7.3,None,4,Low
+75,Male,15.0,Never,19,0.8,8.6,None,4,Moderate
+44,Female,17.63,Never,9,1.1,6.8,Diabetes,10,High
+26,Female,24.81,Never,9,9.8,8.2,Heart Disease,3,Low
+20,Female,23.04,Former,4,2.1,4.6,None,5,Low
+76,Male,18.61,Current,9,6.9,4.7,None,4,Moderate
+77,Male,35.61,Never,19,6.4,3.8,None,8,High
+63,Female,27.13,Former,14,6.3,8.1,None,9,Moderate
+24,Female,27.97,Current,4,2.1,7.9,Diabetes,9,High
+36,Female,21.9,Current,11,5.8,8.3,None,1,Low
+20,Female,29.26,Never,15,6.3,6.1,Heart Disease,1,Moderate
+21,Female,23.52,Current,1,5.7,6.2,Heart Disease,4,Moderate
+33,Female,24.03,Never,16,1.9,6.8,None,5,Low
+53,Female,28.68,Former,4,7.2,9.0,Hypertension,1,Low
+22,Female,17.03,Former,6,0.7,9.4,Heart Disease,9,High
+79,Female,33.8,Current,9,5.9,8.1,Diabetes,9,High
+46,Male,26.45,Never,11,4.4,7.5,Diabetes,5,Moderate
+34,Male,32.16,Never,20,2.5,8.9,None,8,Moderate
+49,Female,19.91,Current,4,8.1,6.6,None,6,Low
+66,Female,20.7,Never,5,1.8,6.5,Diabetes,7,High
+37,Female,19.46,Never,8,9.3,6.8,None,9,Low
+20,Male,26.8,Former,18,8.8,5.6,Hypertension,1,Moderate
+21,Female,25.84,Former,21,3.6,6.8,Diabetes,3,Moderate
+70,Male,23.09,Never,9,3.1,5.4,None,5,Moderate
+24,Female,20.23,Never,15,1.4,8.4,None,9,Low
+57,Female,18.91,Current,20,9.2,7.8,None,6,Moderate
+41,Female,25.25,Never,18,6.3,9.0,Heart Disease,4,Moderate
+66,Female,23.08,Never,14,0.3,4.7,None,1,Low
+21,Male,21.93,Never,11,5.1,9.7,None,6,Low
+73,Male,33.54,Never,21,0.9,4.8,Heart Disease,3,High
+61,Female,25.07,Current,5,5.7,5.3,Hypertension,4,High
+45,Female,32.1,Never,7,5.1,6.1,Hypertension,10,Moderate
+30,Female,22.73,Never,15,0.8,8.8,Diabetes,6,High
+78,Male,26.77,Former,0,8.2,7.3,None,2,Low
+36,Male,25.21,Never,11,2.6,6.7,Heart Disease,1,Moderate
+48,Male,16.67,Never,18,5.4,5.9,Diabetes,4,Moderate
+42,Male,32.93,Current,3,6.4,5.1,None,1,Moderate
+32,Male,24.8,Former,17,9.6,8.6,None,5,Low
+43,Female,29.38,Never,9,4.9,8.1,None,5,Low
+27,Female,21.59,Never,18,9.2,8.9,Hypertension,9,Moderate
+18,Male,24.64,Never,13,3.5,7.6,Hypertension,4,Low
+35,Male,20.99,Never,3,8.6,3.3,Hypertension,3,Low
+24,Male,31.93,Former,16,2.4,5.3,Heart Disease,7,High
+43,Female,27.12,Former,1,7.1,7.7,None,7,Low
+71,Male,27.41,Former,5,0.9,6.5,Diabetes,1,High
+28,Female,32.56,Current,19,9.9,6.2,Hypertension,1,High
+18,Female,31.51,Never,19,9.5,5.5,None,2,Low
+24,Male,29.48,Current,1,4.4,8.3,None,8,Moderate
+49,Female,18.11,Former,8,5.2,7.6,Hypertension,3,Low
+35,Female,21.88,Never,2,6.0,7.7,Hypertension,10,Low
+48,Male,20.28,Current,5,2.8,6.1,None,5,Moderate
+19,Male,29.28,Never,21,6.7,7.2,Diabetes,10,High
+38,Female,26.39,Former,4,7.0,5.1,None,3,Low
+43,Female,18.27,Former,14,5.3,6.8,None,5,Low
+44,Female,24.52,Never,17,1.5,3.5,Diabetes,2,High
+52,Female,17.73,Current,19,9.2,4.8,None,9,High
+66,Male,25.22,Never,7,1.2,6.5,Hypertension,6,High
+46,Female,16.89,Current,15,6.3,10.3,Hypertension,1,High
+70,Female,28.25,Never,10,1.0,4.5,None,8,High
+50,Male,27.47,Never,2,1.5,5.3,None,9,Moderate
+34,Female,35.42,Never,4,0.2,7.3,None,7,Moderate
+32,Female,29.91,Current,16,3.6,9.5,None,9,High
+37,Female,23.3,Never,15,6.4,7.3,Hypertension,3,Low
+55,Male,29.75,Current,11,5.2,8.0,None,5,Moderate
+33,Male,18.23,Never,17,6.7,6.5,Heart Disease,9,High
+74,Female,20.5,Never,15,6.8,6.3,None,7,Low
+47,Female,27.23,Never,7,1.4,7.1,None,7,Low
+71,Female,15.0,Never,6,0.6,6.1,Heart Disease,8,High
+60,Female,25.31,Current,20,6.3,8.0,None,7,High
+38,Male,20.19,Never,21,6.5,4.8,Hypertension,2,Moderate
+32,Male,26.03,Former,0,5.6,8.2,Hypertension,3,Low
+64,Male,19.9,Former,17,2.5,7.1,Heart Disease,8,High
+38,Male,27.71,Former,2,8.1,6.7,None,3,Low
+33,Male,25.6,Former,18,0.8,4.7,None,7,High
+75,Female,32.78,Current,12,6.3,5.6,Heart Disease,5,High
+47,Male,25.54,Former,15,1.2,8.7,None,7,High
+21,Male,21.5,Former,15,6.5,6.7,Diabetes,3,Moderate
+48,Female,24.22,Former,13,4.2,7.4,Hypertension,4,Moderate
+46,Male,18.51,Former,5,7.2,5.8,Hypertension,7,Moderate
+71,Male,27.61,Never,17,0.5,7.0,Diabetes,2,High
+62,Female,28.57,Former,12,5.6,5.1,Heart Disease,4,High
+29,Male,38.34,Never,11,1.4,7.1,None,10,Moderate
+27,Female,22.27,Current,7,6.8,7.5,Hypertension,2,Low
+55,Female,24.11,Current,0,1.2,7.4,Diabetes,6,High
+20,Male,22.51,Current,12,0.7,5.7,None,2,Moderate
+37,Female,26.6,Current,7,7.1,6.5,Heart Disease,8,High
+26,Female,27.48,Former,14,0.6,7.8,None,2,Low
+19,Female,25.22,Former,8,2.2,6.7,None,6,Low
+74,Female,31.15,Never,21,8.2,6.6,Diabetes,5,High
+23,Female,22.29,Never,14,8.1,9.7,Heart Disease,7,Moderate
+18,Female,30.63,Never,10,8.5,5.7,None,1,Low
+75,Female,28.3,Never,15,3.3,8.5,Diabetes,6,High
+29,Male,25.44,Current,14,5.3,5.4,None,6,Moderate
+68,Female,23.86,Current,13,7.7,7.9,None,3,Moderate
+19,Female,38.12,Former,12,1.4,8.0,None,3,Moderate
+27,Female,21.25,Never,20,7.2,6.3,Diabetes,8,Moderate
+24,Male,27.05,Former,6,1.0,5.3,None,6,Moderate
+61,Male,21.6,Never,9,9.1,4.2,None,6,Low
+56,Female,34.79,Current,5,6.4,6.1,Diabetes,10,High
+47,Female,30.11,Current,12,4.9,7.7,None,5,Moderate
+32,Male,21.97,Never,21,4.8,5.5,None,9,Moderate
+23,Male,28.17,Never,13,1.8,7.1,None,10,Moderate
+53,Male,26.84,Never,4,3.5,4.9,Diabetes,6,Moderate
+32,Female,22.81,Never,20,7.3,6.7,Hypertension,3,Low
+54,Male,29.44,Never,17,5.4,5.4,Diabetes,5,High
+60,Other,27.52,Never,9,5.3,6.9,None,1,Low
+70,Male,26.62,Never,3,2.0,6.3,None,7,Moderate
+48,Male,25.28,Never,8,6.9,5.3,Diabetes,3,Moderate
+18,Male,27.74,Never,17,3.9,6.1,None,10,Moderate
+35,Female,26.69,Former,12,1.8,5.7,None,7,Moderate
+70,Female,25.81,Never,4,9.4,5.2,None,5,Low
+51,Female,22.17,Current,3,5.1,8.5,None,2,Low
+56,Female,34.31,Never,21,5.3,6.5,None,1,Moderate
+46,Male,20.04,Never,9,9.8,3.9,Heart Disease,7,Moderate
+28,Female,27.72,Never,15,3.7,6.1,None,8,Low
+73,Male,23.83,Former,7,9.4,8.3,Hypertension,3,Low
+65,Male,34.65,Never,1,6.9,5.9,None,1,Low
+79,Male,20.8,Former,9,6.3,9.1,Hypertension,4,Moderate
+71,Male,21.68,Never,15,2.3,5.8,Hypertension,8,High
+36,Female,20.46,Current,7,0.5,7.7,Heart Disease,6,High
+33,Female,27.18,Never,13,4.4,8.5,None,1,Low
+33,Female,18.36,Never,9,0.1,7.6,Diabetes,2,Moderate
+74,Female,23.01,Current,7,0.7,5.1,None,2,Moderate
+52,Female,15.0,Never,5,6.0,5.7,Hypertension,8,Moderate
+46,Male,26.75,Never,5,7.2,8.6,Heart Disease,8,Moderate
+78,Male,22.9,Current,5,1.7,5.9,Hypertension,5,High
+55,Male,17.76,Never,15,7.3,8.4,Diabetes,7,Moderate
+74,Female,31.15,Never,7,9.5,6.4,Heart Disease,1,Moderate
+79,Other,18.7,Never,16,7.4,7.2,Heart Disease,6,High
+22,Male,29.64,Never,6,7.8,5.1,None,3,Low
+40,Female,21.85,Current,7,7.0,6.1,None,9,Moderate
+63,Female,33.83,Former,20,2.2,5.8,Hypertension,5,High
+68,Female,29.4,Former,19,3.6,7.3,Heart Disease,9,High
+27,Female,20.26,Never,8,9.5,7.1,None,6,Low
+37,Female,20.73,Former,5,6.6,7.6,None,5,Low
+51,Female,28.65,Former,15,7.9,6.3,Hypertension,10,High
+67,Female,24.14,Never,1,9.7,5.7,None,10,Low
+25,Male,24.62,Current,10,2.3,7.3,None,5,Moderate
+55,Female,32.12,Former,13,3.2,5.6,None,4,Moderate
+36,Male,21.61,Current,14,6.4,8.5,None,7,Moderate
+31,Female,25.97,Never,2,0.2,6.8,Diabetes,2,Moderate
+49,Male,30.46,Never,0,5.7,6.5,None,4,Low
+43,Male,29.71,Former,6,8.1,7.6,None,9,Low
+57,Male,24.67,Current,2,6.1,6.9,None,9,Moderate
+37,Male,24.0,Never,11,3.0,4.7,None,5,Low
+69,Male,16.46,Never,20,7.2,5.5,None,4,Moderate
+22,Male,20.01,Current,6,1.5,8.5,None,9,Moderate
+71,Male,27.16,Never,9,8.9,7.1,None,3,Low
+19,Male,24.78,Never,4,1.0,4.6,Hypertension,1,Low
+63,Female,25.89,Former,0,8.6,7.5,None,1,Low
+39,Female,30.9,Never,15,5.0,6.2,None,2,Low
+41,Female,19.33,Never,5,4.3,5.8,None,9,Low
+19,Male,24.27,Never,12,5.0,5.4,None,1,Low
+61,Male,26.48,Current,15,2.0,8.4,None,4,High
+28,Female,21.84,Never,18,4.6,4.2,None,7,Moderate
+58,Male,32.94,Former,4,8.5,5.8,None,7,Low
+62,Male,30.22,Current,12,8.0,7.2,None,9,High
+70,Female,27.01,Former,20,1.6,9.2,Heart Disease,10,High
+61,Female,34.83,Former,10,6.7,7.8,None,5,Moderate
+36,Male,17.71,Former,0,8.6,5.8,None,3,Low
+63,Female,25.46,Never,5,8.2,9.1,Hypertension,1,Low
+69,Male,27.4,Former,17,4.3,5.1,None,9,High
+37,Female,20.74,Current,17,0.5,7.4,Diabetes,4,High
+25,Male,27.06,Current,6,9.3,7.7,None,9,Low
+73,Male,19.75,Never,4,4.0,5.8,None,4,Low
+27,Female,29.09,Never,6,3.6,8.0,Heart Disease,8,Moderate
+54,Male,31.0,Current,5,7.6,6.3,None,7,Moderate
+32,Female,26.92,Never,16,2.6,8.0,None,8,Moderate
+25,Male,15.87,Current,18,8.3,4.4,Hypertension,7,High
+66,Female,20.47,Never,1,0.8,7.5,Heart Disease,4,Moderate
+26,Female,28.44,Former,16,7.4,6.4,None,2,Low
+59,Female,25.61,Current,16,9.7,8.6,Hypertension,1,Moderate
+60,Female,15.0,Never,13,10.0,6.9,None,5,Low
+21,Male,31.96,Never,19,9.2,8.7,Hypertension,9,Moderate
+28,Female,26.21,Current,0,8.7,7.7,None,7,Low
+67,Male,21.24,Never,15,2.8,6.8,Hypertension,7,Moderate
+49,Female,30.67,Never,2,9.7,8.1,None,3,Low
+25,Female,21.98,Former,19,9.3,8.1,Hypertension,5,Low
+79,Female,21.92,Never,10,5.3,7.7,None,5,Low
+34,Female,27.36,Former,1,4.0,3.8,Hypertension,2,Moderate
+18,Female,34.76,Never,16,1.1,5.6,Diabetes,7,High
+75,Male,33.94,Never,16,5.9,8.9,Diabetes,4,High
+19,Female,27.37,Current,10,7.0,5.2,Heart Disease,5,High
+52,Female,27.9,Never,6,4.0,8.2,None,6,Low
+79,Male,29.62,Never,0,4.1,8.0,Hypertension,1,Moderate
+53,Female,18.96,Former,19,5.7,6.0,None,10,Moderate
+54,Male,28.85,Current,4,0.3,4.2,Heart Disease,3,High
+42,Male,21.68,Former,18,9.6,6.2,Hypertension,7,Moderate
+25,Male,27.16,Current,12,2.9,9.9,None,8,High
+53,Male,24.32,Never,15,1.4,5.8,None,2,Moderate
+73,Female,28.11,Never,15,0.1,5.9,Diabetes,3,High
+23,Female,26.11,Current,18,8.6,5.6,Diabetes,5,High
+72,Female,15.0,Current,0,8.6,8.7,Diabetes,9,High
+43,Female,26.43,Former,21,1.0,6.7,None,7,High
+51,Male,28.84,Never,0,1.5,6.1,None,5,Low
+28,Male,27.82,Never,21,4.5,9.0,Heart Disease,9,High
+56,Male,24.97,Never,5,1.9,7.8,Hypertension,5,Moderate
+29,Female,34.04,Current,18,7.4,5.7,Hypertension,9,High
+34,Male,27.12,Current,1,0.6,5.3,Hypertension,8,High
+62,Female,27.78,Never,10,5.5,8.6,Hypertension,2,Moderate
+21,Female,30.93,Never,11,3.8,7.0,Diabetes,4,Moderate
+45,Female,27.39,Never,20,4.6,4.8,Hypertension,1,Moderate
+54,Female,20.83,Never,2,4.2,4.5,Heart Disease,3,Moderate
+26,Male,15.0,Former,0,1.5,5.4,Diabetes,1,Moderate
+36,Female,23.02,Former,14,2.2,5.3,None,2,Low
+39,Female,29.46,Never,1,0.6,4.1,None,1,Low
+59,Female,23.66,Former,17,1.2,5.5,Hypertension,7,High
+78,Female,29.67,Current,0,9.8,5.7,Hypertension,5,High
+69,Female,26.27,Never,21,2.8,6.4,Hypertension,5,High
+29,Other,32.2,Never,11,3.1,9.4,Heart Disease,8,High
+19,Male,23.96,Never,20,1.3,6.6,None,9,Moderate
+21,Female,27.93,Never,2,7.6,6.8,None,6,Low
+54,Female,28.13,Former,6,9.2,7.7,Diabetes,5,Moderate
+27,Male,33.31,Former,10,7.9,6.7,Heart Disease,7,High
+32,Female,16.63,Never,0,6.1,7.6,None,5,Low
+70,Male,23.12,Never,2,8.1,7.4,None,5,Low
+72,Female,29.91,Current,7,4.0,7.2,None,3,High
+70,Male,33.54,Never,16,8.6,10.9,None,2,Moderate
+33,Male,26.75,Former,15,8.0,8.3,None,2,Low
+56,Female,23.98,Former,1,0.0,5.5,None,7,Moderate
+55,Male,29.44,Current,1,4.9,7.5,None,9,Moderate
+29,Male,30.02,Former,14,2.6,5.9,Hypertension,5,Moderate
+52,Male,23.63,Current,7,0.9,7.6,Hypertension,1,Moderate
+50,Female,27.22,Former,17,8.5,5.1,Hypertension,7,High
+42,Female,31.64,Never,6,0.1,5.4,None,10,High
+64,Female,35.33,Never,7,7.3,7.5,None,6,Moderate
+60,Male,29.36,Never,4,9.9,8.4,None,1,Low
+51,Female,25.73,Never,5,4.8,7.7,Heart Disease,1,Low
+62,Male,25.22,Never,15,3.7,8.2,None,6,Low
+65,Female,28.4,Never,10,6.1,7.5,Hypertension,9,Moderate
+53,Male,24.9,Never,14,8.0,7.2,Hypertension,1,Low
+34,Male,26.49,Never,1,2.4,6.3,Heart Disease,8,High
+65,Male,20.0,Never,11,2.5,8.1,None,8,Moderate
+62,Female,32.24,Current,10,6.1,8.4,None,1,Moderate
+78,Female,19.57,Former,20,9.4,6.9,Diabetes,3,Moderate
+27,Male,23.25,Current,9,3.0,6.8,None,1,Low
+43,Female,26.01,Former,2,3.8,9.2,Hypertension,6,Moderate
+75,Female,35.85,Current,15,9.9,7.0,None,2,High
+49,Male,23.3,Current,3,1.8,7.1,Heart Disease,10,High
+76,Female,22.04,Never,19,0.8,7.7,Diabetes,1,High
+18,Female,22.64,Current,8,5.9,6.9,None,7,Low
+20,Male,34.13,Never,17,0.2,5.9,Diabetes,8,High
+67,Female,15.0,Former,14,1.8,7.5,Diabetes,2,High
+40,Male,20.29,Current,10,6.2,6.9,Hypertension,3,Moderate
+50,Female,39.7,Never,12,6.6,9.6,None,8,High
+44,Male,28.57,Former,4,5.1,8.1,None,1,Low
+43,Female,19.75,Never,1,3.8,6.2,Hypertension,5,Low
+76,Male,25.28,Never,16,5.8,8.0,None,3,Low
+23,Female,25.85,Never,21,6.4,7.4,Diabetes,1,Low
+65,Female,29.9,Never,18,8.0,8.8,None,5,Moderate
+73,Male,35.07,Never,6,7.9,6.3,Hypertension,5,Moderate
+58,Female,27.52,Former,7,6.6,7.3,None,4,Low
+42,Other,22.69,Former,7,8.9,6.9,Hypertension,9,Low
+27,Female,29.59,Never,15,8.4,7.1,None,1,Low
+60,Male,21.87,Former,13,1.3,5.8,None,5,Moderate
+47,Female,20.13,Never,17,9.6,7.8,None,2,Low
+27,Male,16.35,Never,20,8.9,7.6,Hypertension,8,Moderate
+40,Male,17.36,Current,8,3.2,8.8,None,6,Moderate
+77,Female,20.84,Current,14,0.2,7.0,Diabetes,8,High
+34,Female,19.38,Never,11,6.0,6.4,None,2,Low
+29,Female,27.13,Never,21,4.4,8.1,Hypertension,5,Moderate
+60,Male,19.26,Current,7,7.5,5.9,Hypertension,1,Moderate
+30,Female,15.0,Current,4,5.2,8.5,None,4,Low
+75,Female,20.07,Never,8,0.8,8.5,None,10,Moderate
+71,Male,23.05,Never,13,2.4,8.8,None,8,Moderate
+78,Female,22.35,Never,20,8.8,7.5,Hypertension,1,Low
+74,Male,33.4,Former,18,0.4,6.3,Heart Disease,4,High
+33,Male,22.31,Current,0,7.4,7.2,None,9,Low
+31,Female,30.08,Former,11,2.9,7.5,Diabetes,2,Moderate
+39,Other,25.4,Never,3,4.5,6.2,Hypertension,8,Moderate
+47,Male,25.28,Former,7,5.3,8.9,Hypertension,4,Moderate
+72,Male,21.16,Current,20,2.5,7.8,None,5,High
+63,Male,25.19,Never,21,6.5,5.8,Heart Disease,9,High
+57,Female,21.52,Current,3,6.9,9.6,None,7,Moderate
+72,Male,26.38,Never,3,0.9,7.1,Diabetes,3,Moderate
+58,Female,24.27,Never,15,3.7,5.5,None,1,Low
+41,Other,20.59,Former,9,7.4,5.8,Diabetes,3,Low
+43,Male,30.66,Never,9,7.2,9.1,Heart Disease,5,High
+50,Female,27.72,Current,19,5.4,9.6,Heart Disease,2,High
+23,Female,23.17,Former,20,7.8,8.4,None,9,Low
+63,Female,26.26,Never,19,1.1,8.8,Diabetes,1,High
+58,Male,25.06,Never,17,1.2,8.7,None,6,Moderate
+63,Male,20.99,Former,21,6.6,7.8,Hypertension,10,High
+51,Male,25.87,Never,15,6.9,7.5,None,4,Low
+66,Female,22.27,Former,19,8.1,7.8,Hypertension,6,Moderate
+76,Female,20.59,Never,11,1.8,8.0,None,1,Low
+53,Male,17.06,Never,1,5.2,6.0,None,8,Low
+45,Male,23.64,Former,17,6.6,8.0,None,10,Moderate
+24,Female,28.45,Never,20,2.2,9.0,None,8,Moderate
+66,Male,21.89,Former,6,5.2,6.7,None,2,Low
+74,Male,38.61,Former,9,6.4,6.6,Diabetes,4,High
+61,Female,30.11,Never,12,2.1,7.7,Diabetes,8,High
+71,Male,32.28,Former,14,3.8,6.1,Diabetes,8,High
+71,Male,29.64,Current,14,2.2,5.2,Diabetes,5,High
+67,Male,35.13,Current,8,9.0,8.6,None,10,High
+49,Male,21.41,Never,18,2.4,6.4,None,3,Low
+24,Female,15.0,Never,17,1.2,7.0,None,8,Moderate
+18,Female,23.18,Former,20,0.4,6.1,None,5,Moderate
+30,Female,28.4,Former,12,0.4,8.8,Hypertension,8,High
+44,Male,26.29,Former,1,1.9,8.2,Diabetes,6,Moderate
+64,Female,26.93,Former,18,6.1,6.7,Hypertension,5,High
+46,Male,32.37,Current,1,0.2,5.3,Diabetes,9,High
+19,Female,27.49,Never,4,2.9,6.5,None,9,Low
+31,Male,29.65,Former,6,0.6,7.8,Diabetes,9,High
+78,Female,20.61,Never,4,4.0,7.3,None,1,Low
+79,Male,19.8,Never,15,0.5,7.2,Heart Disease,5,High
+41,Male,33.89,Former,9,6.1,7.3,None,8,Moderate
+67,Female,26.02,Never,4,6.9,8.1,None,9,Low
+62,Male,22.26,Never,0,7.3,6.9,None,4,Low
+75,Male,22.27,Current,4,2.2,7.6,None,8,Moderate
+73,Female,22.12,Current,15,8.7,5.6,None,6,High
+56,Female,21.81,Former,17,6.9,10.6,None,3,Moderate
+42,Male,18.83,Current,6,0.6,6.6,Hypertension,9,High
+56,Female,17.7,Never,1,4.4,7.3,Heart Disease,5,Low
+37,Female,24.49,Current,12,7.7,7.8,None,7,Low
+39,Female,22.42,Never,17,3.1,6.4,None,3,Low
+55,Female,31.26,Never,1,3.8,7.0,Diabetes,1,Moderate
+53,Female,27.02,Never,17,6.3,7.0,None,5,Low
+54,Female,26.88,Never,3,0.6,5.7,Diabetes,8,High
+41,Female,21.64,Former,5,9.7,7.6,None,4,Low
+43,Female,24.87,Never,13,1.7,4.7,None,10,Moderate
+18,Male,27.38,Former,1,0.3,9.5,None,8,Moderate
+55,Male,29.22,Never,6,0.1,8.1,None,7,Moderate
+53,Male,25.01,Never,3,4.0,7.9,Hypertension,9,Moderate
+75,Female,31.11,Current,4,8.8,4.6,Diabetes,9,High
+49,Male,25.54,Former,17,8.2,5.9,None,8,Moderate
+46,Female,29.62,Current,5,9.1,8.9,Heart Disease,9,High
+22,Female,22.95,Never,0,5.3,11.0,None,8,Low
+30,Other,16.07,Never,4,4.5,8.7,None,9,Low
+38,Male,26.9,Former,1,3.9,8.5,Heart Disease,2,Moderate
+41,Female,29.27,Former,13,0.5,7.7,Heart Disease,4,High
+40,Female,28.49,Never,21,9.1,5.8,Hypertension,9,Moderate
+42,Male,27.7,Current,3,5.0,8.4,None,5,Moderate
+65,Female,23.69,Former,16,4.6,5.5,None,1,Low
+26,Male,21.3,Former,7,5.2,5.3,None,9,Low
+38,Female,28.37,Never,1,7.9,5.2,Diabetes,7,Moderate
+28,Female,27.72,Former,15,2.2,8.4,None,10,Moderate
+37,Male,22.58,Never,4,7.1,6.9,Hypertension,1,Low
+60,Male,31.27,Current,11,7.1,7.1,None,2,Moderate
+20,Male,20.91,Never,11,8.5,7.0,None,6,Low
+39,Male,22.47,Never,13,0.1,5.4,None,2,Low
+19,Female,34.01,Never,2,1.7,6.1,None,6,Moderate
+77,Male,30.02,Former,5,4.7,6.1,Hypertension,4,High
+63,Male,23.64,Current,16,8.5,5.0,Heart Disease,3,High
+33,Female,26.99,Current,20,9.7,6.3,Heart Disease,8,High
+30,Female,26.3,Former,0,5.9,5.5,Hypertension,1,Low
+24,Female,15.0,Current,9,2.1,7.8,None,9,Moderate
+47,Female,20.79,Former,19,1.8,7.9,Heart Disease,2,High
+64,Male,25.24,Never,6,6.4,5.2,Heart Disease,6,Moderate
+54,Female,23.65,Former,9,2.1,6.6,Heart Disease,10,High
+72,Male,26.78,Never,19,5.5,9.6,None,2,Moderate
+39,Female,31.37,Never,21,8.3,5.6,None,10,Moderate
+35,Other,23.83,Never,14,3.9,7.6,Diabetes,4,Moderate
+47,Female,20.0,Never,15,3.8,7.1,None,8,Low
+30,Female,27.19,Current,13,0.4,8.5,None,9,High
+78,Female,23.8,Current,6,2.5,7.4,None,3,Moderate
+29,Male,24.69,Never,19,7.0,6.4,Hypertension,4,Low
+47,Female,23.98,Former,0,3.6,7.1,None,9,Low
+50,Female,37.16,Never,1,1.6,7.1,Hypertension,2,Moderate
+21,Other,15.0,Never,13,1.1,6.9,Hypertension,2,Low
+47,Female,23.48,Never,18,1.0,5.2,None,4,Moderate
+46,Male,25.48,Never,17,6.6,8.7,None,7,Moderate
+34,Female,21.44,Never,14,6.1,8.5,Heart Disease,9,Moderate
+25,Male,30.18,Never,8,5.2,5.5,None,6,Low
+20,Male,29.73,Never,7,5.0,6.6,None,5,Low
+18,Male,25.25,Never,9,1.5,6.7,None,9,Low
+47,Female,24.09,Current,5,5.0,5.4,None,2,Moderate
+23,Male,24.92,Never,9,0.6,4.4,Hypertension,10,High
+77,Male,24.96,Never,2,9.3,6.1,None,4,Low
+33,Male,25.09,Former,7,0.6,6.5,Heart Disease,3,High
+58,Female,24.52,Never,20,4.2,5.0,None,10,High
+59,Female,26.81,Former,15,0.0,7.2,Heart Disease,7,High
+48,Male,29.42,Never,3,7.9,8.6,Hypertension,5,Low
+72,Male,19.1,Former,6,1.7,8.2,None,4,Moderate
+24,Female,20.04,Former,5,9.2,6.8,Hypertension,5,Low
+32,Male,16.41,Former,6,0.4,4.4,None,8,Moderate
+33,Female,30.01,Former,15,8.2,8.0,Heart Disease,2,Moderate
+26,Male,26.8,Never,19,6.6,7.2,Diabetes,2,Moderate
+36,Female,28.13,Never,15,2.5,7.6,None,4,Low
+37,Male,18.07,Never,10,2.0,9.7,None,5,Low
+65,Female,34.78,Former,3,3.6,5.8,Heart Disease,9,High
+36,Male,22.33,Never,3,8.3,3.0,Hypertension,3,Low
+72,Female,26.37,Never,17,8.6,5.5,None,8,Moderate
+65,Other,29.94,Former,14,1.8,7.7,None,10,High
+73,Female,20.37,Never,11,3.5,7.0,None,5,Low
+24,Male,22.66,Never,12,2.4,5.3,Diabetes,10,High
+79,Male,26.43,Former,18,1.2,5.0,Hypertension,9,High
+56,Female,40.36,Never,17,6.5,6.5,Diabetes,8,High
+78,Female,27.07,Current,1,3.5,5.3,Hypertension,4,High
+40,Male,33.85,Current,8,2.3,7.7,Hypertension,4,High
+77,Male,31.77,Current,0,8.7,6.4,None,9,High
+54,Male,27.41,Never,8,7.5,6.1,Diabetes,5,Moderate
+22,Female,20.36,Never,14,7.7,5.9,None,1,Low
+43,Female,31.01,Former,4,0.4,7.4,Diabetes,8,High
+26,Female,17.71,Former,3,9.2,7.1,None,4,Low
+76,Female,33.82,Former,10,5.7,7.3,Hypertension,10,High
+36,Male,26.54,Never,11,5.0,7.3,Heart Disease,9,High
+31,Male,15.0,Never,15,0.1,6.9,Diabetes,2,Moderate
+52,Male,23.73,Never,0,9.0,5.6,None,10,Low
+44,Female,28.9,Never,5,5.4,6.0,Diabetes,10,High
+24,Male,24.27,Never,17,8.3,6.4,None,8,Low
+68,Male,29.22,Current,15,6.6,9.9,None,3,High
+70,Male,21.08,Never,19,8.0,5.1,Diabetes,7,High
+64,Male,18.71,Former,17,6.9,6.4,Diabetes,9,High
+56,Female,25.13,Current,18,9.2,7.1,None,9,Moderate
+42,Male,25.66,Never,11,2.3,6.6,Heart Disease,5,Moderate
+51,Male,23.69,Former,21,2.0,8.5,None,8,Moderate
+50,Female,31.88,Former,9,7.1,6.6,Heart Disease,4,High
+28,Male,21.08,Never,19,5.0,6.7,Diabetes,3,Moderate
+23,Male,27.13,Never,8,6.0,8.1,Heart Disease,7,Moderate
+33,Male,25.85,Current,9,7.1,9.5,Diabetes,5,High
+46,Female,17.41,Former,15,5.5,9.0,Heart Disease,3,High
+27,Male,18.64,Current,8,7.9,6.8,Hypertension,7,Moderate
+24,Female,25.56,Current,3,3.2,6.9,None,4,Low
+70,Female,35.8,Never,19,8.6,7.1,None,6,Moderate
+41,Female,28.51,Former,9,1.1,7.2,Diabetes,4,High
+54,Male,16.53,Former,20,6.3,5.8,None,9,Moderate
+50,Female,15.0,Former,8,8.9,8.3,Heart Disease,9,High
+63,Male,29.31,Former,21,2.5,7.3,None,5,High
+63,Male,25.0,Former,13,3.3,6.9,Heart Disease,8,High
+36,Female,31.43,Current,16,3.1,5.2,None,2,High
+70,Male,20.92,Never,16,5.6,7.1,Diabetes,10,High
+41,Male,27.32,Former,4,4.1,4.3,Heart Disease,3,High
+69,Male,29.9,Never,17,1.1,6.2,None,9,High
+43,Male,23.17,Former,20,8.9,6.2,Hypertension,9,Moderate
+24,Male,23.28,Current,14,2.0,7.4,None,2,Low
+65,Female,25.63,Current,20,5.3,9.6,Diabetes,1,High
+19,Female,28.32,Never,18,5.9,7.8,Diabetes,8,Moderate
+65,Male,25.43,Former,14,0.4,9.0,None,9,High
+20,Female,30.56,Never,10,1.0,7.9,None,8,Low
+30,Male,23.1,Never,18,9.7,8.6,None,1,Low
+55,Male,18.59,Never,4,6.6,9.6,None,7,Low
+76,Male,35.78,Current,12,0.3,6.0,Diabetes,4,High
+43,Male,22.36,Never,17,7.9,5.9,None,10,Low
+25,Male,22.54,Current,20,5.1,7.9,Heart Disease,9,High
+32,Male,25.16,Never,5,0.8,7.0,Heart Disease,8,Moderate
+73,Male,25.85,Former,2,6.8,7.3,Heart Disease,5,Moderate
+63,Female,23.49,Former,7,5.0,6.7,Hypertension,4,Moderate
+24,Male,25.41,Former,19,2.0,6.2,None,9,Moderate
+41,Male,25.29,Former,11,8.8,9.3,Diabetes,2,Moderate
+34,Male,26.41,Former,1,2.9,5.5,Diabetes,2,Moderate
+29,Female,15.0,Current,2,2.8,8.0,Heart Disease,1,High
+70,Male,35.28,Former,7,2.7,7.7,None,6,High
+56,Female,24.73,Never,7,7.7,4.8,None,1,Low
+29,Male,28.52,Never,2,7.1,5.8,Heart Disease,6,Moderate
+58,Male,18.33,Former,10,9.0,6.1,Diabetes,2,Low
+43,Female,23.05,Never,10,2.3,7.8,None,9,Low
+21,Male,22.0,Former,4,7.9,6.5,Diabetes,5,Low
+45,Male,33.14,Former,5,5.7,6.9,None,1,Low
+29,Male,22.45,Never,14,3.1,5.0,Hypertension,7,Moderate
+33,Other,29.44,Current,20,0.4,10.3,None,4,High
+72,Female,22.12,Former,21,8.2,7.1,None,3,Low
+62,Female,23.15,Former,12,2.4,7.7,None,7,Low
+26,Other,24.22,Former,0,6.3,6.2,None,10,Low
+70,Male,32.18,Current,19,5.5,6.1,None,10,High
+53,Other,15.67,Former,20,0.0,9.7,None,5,High
+72,Male,18.66,Current,6,9.9,4.3,None,9,Moderate
+64,Female,15.37,Never,8,8.1,7.4,Hypertension,3,Low
+39,Male,19.84,Former,0,4.9,5.3,Diabetes,9,Moderate
+51,Male,21.28,Former,17,6.8,6.4,Hypertension,10,High
+50,Female,17.1,Never,17,4.8,6.1,None,6,Low
+62,Male,21.68,Never,0,7.4,5.6,None,6,Low
+33,Other,15.02,Former,15,1.3,7.0,Diabetes,6,High
+38,Male,20.21,Never,9,4.5,3.4,Heart Disease,1,Moderate
+33,Female,31.74,Current,12,3.4,6.6,Heart Disease,9,High
+36,Other,27.6,Never,4,4.6,6.9,Heart Disease,8,Moderate
+27,Male,26.47,Never,17,4.5,5.1,Hypertension,9,Moderate
+20,Female,20.29,Former,8,1.4,9.1,Heart Disease,2,Moderate
+76,Female,17.51,Never,18,9.8,6.2,None,9,Moderate
+22,Female,19.58,Never,3,0.2,6.7,Diabetes,4,Low
+73,Male,25.28,Former,12,0.1,6.2,Heart Disease,9,High
+18,Female,30.01,Former,6,3.7,6.9,Diabetes,10,High
+66,Female,30.19,Never,21,6.2,8.8,None,9,High
+38,Male,28.78,Former,12,1.8,10.5,None,10,High
+50,Male,21.66,Former,15,5.3,8.0,None,2,Low
+35,Male,25.63,Current,1,7.2,8.5,None,4,Low
+48,Female,23.83,Never,14,0.9,9.4,Diabetes,3,High
+45,Male,24.45,Never,2,9.8,7.3,Diabetes,6,Low
+50,Female,36.09,Current,7,3.4,9.2,None,10,High
+42,Other,16.34,Former,4,6.4,8.1,Diabetes,7,Moderate
+51,Male,24.28,Never,0,1.1,7.2,None,6,Low
+69,Male,31.8,Current,12,7.1,7.5,Hypertension,9,High
+44,Female,17.88,Never,5,8.4,4.5,None,2,Low
+40,Male,22.15,Current,11,1.1,7.4,Hypertension,7,High
+26,Female,22.75,Former,16,1.3,4.8,Diabetes,6,High
+40,Female,24.34,Current,3,2.8,4.7,Diabetes,3,High
+25,Female,17.2,Current,15,0.1,7.3,Diabetes,7,High
+29,Male,28.6,Never,6,9.9,5.4,None,9,Low
+77,Female,28.96,Current,7,6.0,7.0,Hypertension,9,High
+23,Female,28.14,Never,12,6.1,7.2,None,9,Low
+47,Male,20.97,Former,13,9.6,7.3,None,9,Low
+69,Female,25.95,Former,14,8.3,5.7,Hypertension,5,Moderate
+77,Female,20.82,Never,4,8.1,8.3,Hypertension,1,Low
+27,Female,23.77,Never,12,3.4,6.9,Heart Disease,10,Moderate
+28,Male,36.7,Never,5,3.3,7.6,None,5,Low
+41,Male,26.0,Never,6,2.9,5.3,Diabetes,7,Moderate
+52,Male,19.32,Never,20,3.5,6.8,None,1,Low
+77,Male,26.44,Current,2,3.7,8.5,Hypertension,9,High
+30,Male,18.47,Former,9,1.4,8.4,Diabetes,9,High
+28,Other,19.27,Current,9,3.6,5.9,Diabetes,10,High
+33,Male,20.09,Current,5,4.5,6.2,Diabetes,2,Moderate
+72,Female,23.19,Former,17,3.1,5.6,Diabetes,9,High
+19,Male,30.37,Never,10,1.7,6.1,None,7,Moderate
+41,Male,28.51,Current,15,3.7,5.0,Heart Disease,2,High
+25,Male,28.22,Former,8,4.8,6.8,Heart Disease,6,High
+27,Male,19.79,Former,19,7.2,7.9,None,5,Low
+74,Female,22.69,Current,16,7.1,5.9,None,7,Moderate
+18,Female,26.91,Former,7,2.0,6.9,None,1,Low
+37,Female,22.23,Former,21,0.4,6.7,Diabetes,6,High
+74,Male,24.05,Current,19,3.0,8.5,Heart Disease,7,High
+55,Female,27.8,Never,13,1.6,6.1,Diabetes,8,High
+22,Male,23.69,Current,0,4.0,6.2,None,8,Moderate
+46,Female,26.68,Never,13,9.8,5.8,None,7,Low
+78,Female,33.78,Never,15,1.8,5.4,None,8,High
+42,Male,24.61,Former,8,3.2,7.7,None,1,Low
+50,Male,31.63,Never,3,7.3,6.8,None,8,Low
+50,Male,28.41,Current,12,5.1,7.1,None,4,Moderate
+58,Male,17.87,Never,17,0.4,8.8,None,6,Moderate
+29,Female,19.77,Former,7,1.6,8.9,None,6,Low
+70,Female,21.17,Never,10,9.4,4.7,Diabetes,10,High
+79,Other,21.05,Current,0,1.0,7.9,None,4,Moderate
+26,Male,25.03,Never,15,6.4,7.3,None,4,Low
+68,Female,28.7,Never,19,7.9,6.4,Hypertension,8,High
+68,Male,32.03,Never,17,2.7,7.5,Heart Disease,7,High
+63,Female,27.1,Former,9,7.3,4.6,Diabetes,4,High
+40,Male,23.18,Current,0,1.7,9.0,Hypertension,4,Moderate
+47,Male,15.0,Current,10,2.8,7.7,Diabetes,9,High
+70,Female,25.87,Never,20,3.1,5.8,Diabetes,9,High
+27,Male,25.63,Never,1,10.0,6.2,Hypertension,2,Low
+69,Male,26.45,Never,4,2.1,4.6,None,4,Moderate
+75,Female,36.45,Former,18,1.3,6.6,Hypertension,8,High
+60,Male,31.95,Former,12,9.3,6.3,None,2,Low
+39,Female,29.58,Never,3,1.6,5.1,None,2,Low
+52,Female,20.5,Former,0,8.8,8.1,None,2,Low
+21,Female,22.83,Current,9,6.5,8.8,None,6,Low
+75,Female,25.01,Never,13,5.8,7.0,None,5,Low
+39,Female,21.47,Never,18,7.5,6.6,Hypertension,4,Low
+21,Female,28.1,Never,19,7.3,7.6,None,2,Low
+67,Female,27.36,Never,10,1.1,7.0,None,7,Moderate
+58,Female,19.84,Never,9,10.0,5.5,None,9,Low
+56,Male,31.72,Former,20,9.4,6.1,None,3,Moderate
+21,Male,26.03,Never,17,9.0,6.6,Diabetes,7,Moderate
+64,Female,16.51,Former,4,6.2,7.3,None,8,Low
+57,Male,25.23,Current,14,5.2,7.0,None,6,Moderate
+67,Male,26.96,Current,15,5.4,7.3,None,6,Moderate
+69,Male,30.56,Former,5,0.1,4.9,None,2,High
+31,Female,23.75,Never,21,5.0,7.9,None,10,Moderate
+31,Male,29.81,Never,6,6.2,7.0,None,10,Low
+75,Female,26.47,Never,12,6.6,10.6,Hypertension,8,High
+50,Female,18.66,Current,10,3.3,6.5,Heart Disease,10,High
+45,Female,18.14,Current,15,4.7,7.5,Hypertension,7,High
+35,Male,31.34,Never,19,6.4,11.0,None,7,Moderate
+57,Female,31.72,Never,8,4.3,7.3,None,9,Low
+64,Female,27.18,Former,8,9.6,6.9,Diabetes,1,Moderate
+18,Male,33.28,Never,16,7.1,5.6,None,3,Low
+52,Female,30.99,Current,20,0.0,9.1,Heart Disease,3,High
+79,Male,29.05,Never,19,0.2,5.4,Hypertension,7,High
+35,Other,20.76,Never,16,6.9,7.6,None,3,Low
+35,Male,34.5,Never,15,4.1,6.3,None,4,Moderate

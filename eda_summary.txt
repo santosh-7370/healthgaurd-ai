@@ -1,0 +1,108 @@
+=== CLEANING CHECKS ===
+Shape: (2000, 10)
+Missing values per column:
+age         0
+gender      0
+bmi         0
+smoking     0
+alcohol     0
+activity    0
+sleep       0
+chronic     0
+stress      0
+risk        0
+Empty-string cells: 0
+Duplicate rows: 0
+Rows after dropping duplicates: 2000 (removed 0)
+
+Data types:
+age           int64
+gender          str
+bmi         float64
+smoking         str
+alcohol       int64
+activity    float64
+sleep       float64
+chronic         str
+stress        int64
+risk            str
+
+Value ranges (sanity check):
+           min   max
+age       18.0  79.0
+bmi       15.0  43.0
+alcohol    0.0  21.0
+activity   0.0  10.0
+sleep      3.0  11.0
+stress     1.0  10.0
+
+Outliers by 1.5 x IQR rule (kept in data):
+  age      : 0
+  bmi      : 13
+  alcohol  : 0
+  activity : 0
+  sleep    : 16
+  stress   : 0
+
+=== EDA ===
+
+Summary statistics:
+           count   mean    std   min    25%    50%    75%   max
+age       2000.0  48.49  17.99  18.0  33.00  49.00  64.00  79.0
+bmi       2000.0  25.52   5.07  15.0  21.93  25.44  28.78  43.0
+alcohol   2000.0  10.55   6.34   0.0   5.00  11.00  16.00  21.0
+activity  2000.0   5.01   2.89   0.0   2.50   5.10   7.40  10.0
+sleep     2000.0   6.97   1.40   3.0   6.00   6.90   7.90  11.0
+stress    2000.0   5.70   2.87   1.0   3.00   6.00   8.00  10.0
+
+Class distribution (Health Risk Level):
+risk
+Low         680
+Moderate    660
+High        660
+
+gender vs risk (row %):
+risk     Low  Moderate  High
+gender                      
+Female  35.7      29.5  34.8
+Male    32.4      36.4  31.2
+Other   34.1      33.0  33.0
+
+smoking vs risk (row %):
+risk      Low  Moderate  High
+smoking                      
+Current  10.2      31.6  58.2
+Former   30.8      31.9  37.3
+Never    46.8      34.2  19.0
+
+chronic vs risk (row %):
+risk            Low  Moderate  High
+chronic                            
+Diabetes       11.0      29.9  59.1
+Heart Disease   6.0      27.0  66.9
+Hypertension   21.8      40.1  38.1
+None           51.8      33.0  15.3
+
+Mean of numeric features by risk level:
+            age    bmi  alcohol  activity  sleep  stress
+risk                                                    
+Low       42.98  24.18     8.55      5.92   7.06    4.63
+Moderate  48.54  25.44    10.52      4.97   6.98    5.65
+High      54.12  26.97    12.65      4.10   6.86    6.87
+
+Correlation between numeric features:
+           age   bmi  alcohol  activity  sleep  stress
+age       1.00  0.01    -0.01      0.03   0.00   -0.01
+bmi       0.01  1.00     0.02      0.01  -0.00    0.02
+alcohol  -0.01  0.02     1.00     -0.01   0.00    0.01
+activity  0.03  0.01    -0.01      1.00   0.03   -0.00
+sleep     0.00 -0.00     0.00      0.03   1.00    0.01
+stress   -0.01  0.02     0.01     -0.00   0.01    1.00
+
+Correlation of numeric features with risk level (Low=0, Moderate=1, High=2):
+age         0.253
+bmi         0.225
+alcohol     0.265
+activity   -0.258
+sleep      -0.060
+stress      0.319

@@ -1,0 +1,71 @@
+[
+  {
+    "model": "Logistic Regression",
+    "best_params": {
+      "C": 10
+    },
+    "cv_f1": 0.8225233396658298,
+    "accuracy": 0.85,
+    "precision": 0.8490387429368992,
+    "recall": 0.8495246583481878,
+    "f1": 0.849250146020642,
+    "roc_auc": 0.9535258755243391
+  },
+  {
+    "model": "KNN",
+    "best_params": {
+      "n_neighbors": 5,
+      "weights": "distance"
+    },
+    "cv_f1": 0.6994044041617684,
+    "accuracy": 0.695,
+    "precision": 0.7047399176749684,
+    "recall": 0.6928104575163397,
+    "f1": 0.6887004174377722,
+    "roc_auc": 0.8714011271627603
+  },
+  {
+    "model": "Random Forest",
+    "best_params": {
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "n_estimators": 200
+    },
+    "cv_f1": 0.7553974594256815,
+    "accuracy": 0.765,
+    "precision": 0.7647557236165955,
+    "recall": 0.7641859774212715,
+    "f1": 0.7643708492765096,
+    "roc_auc": 0.9146845983983826
+  },
+  {
+    "model": "ANN (MLP)",
+    "best_params": {
+      "alpha": 0.01,
+      "hidden_layer_sizes": [
+        64,
+        32
+      ]
+    },
+    "cv_f1": 0.8515828264097784,
+    "accuracy": 0.85,
+    "precision": 0.8513772635160534,
+    "recall": 0.8495246583481878,
+    "f1": 0.8502471193151875,
+    "roc_auc": 0.9524928554642118
+  },
+  {
+    "model": "Gradient Boosting (sklearn)",
+    "best_params": {
+      "learning_rate": 0.1,
+      "max_depth": 3,
+      "max_iter": 200
+    },
+    "cv_f1": 0.802790431583851,
+    "accuracy": 0.8,
+    "precision": 0.8031286181406415,
+    "recall": 0.7991681521093286,
+    "f1": 0.8004937301412517,
+    "roc_auc": 0.9389469209212405
+  }
+]
